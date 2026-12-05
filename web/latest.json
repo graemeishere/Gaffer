@@ -1,8 +1,8 @@
 {
  "meta": {
-  "generated": "2026-12-04T22:26:55+00:00",
-  "gameweek": 14,
-  "deadline": "2026-12-05T11:00:00Z",
+  "generated": "2026-12-05T11:45:43+00:00",
+  "gameweek": 15,
+  "deadline": "2026-12-12T13:30:00Z",
   "horizon": 6,
   "stage": "phase-4",
   "method": "expected-points",
@@ -24,7 +24,7 @@
    "team": "MCI",
    "position": "FWD",
    "price": 15.7,
-   "owned": 76.5,
+   "owned": 76.6,
    "xp": [
     4.92,
     7.7,
@@ -56,7 +56,7 @@
    "team": "BHA",
    "position": "DEF",
    "price": 5.6,
-   "owned": 51.5,
+   "owned": 51.4,
    "xp": [
     4.35,
     5.24,
@@ -87,8 +87,8 @@
    "name": "Gabriel",
    "team": "ARS",
    "position": "DEF",
-   "price": 8.1,
-   "owned": 27.8,
+   "price": 8.2,
+   "owned": 28.0,
    "xp": [
     4.37,
     4.5,
@@ -106,7 +106,7 @@
     12.751
    ],
    "projected": 29.52,
-   "per_million": 3.644,
+   "per_million": 3.6,
    "minutes": 80.59,
    "fixture_score": 1.72,
    "availability": 1.0,
@@ -119,8 +119,8 @@
    "name": "Tavernier",
    "team": "BOU",
    "position": "MID",
-   "price": 6.9,
-   "owned": 38.2,
+   "price": 7.0,
+   "owned": 39.2,
    "xp": [
     4.65,
     3.36,
@@ -138,7 +138,7 @@
     13.541
    ],
    "projected": 28.21,
-   "per_million": 4.088,
+   "per_million": 4.03,
    "minutes": 77.27,
    "fixture_score": 2.29,
    "availability": 1.0,
@@ -152,7 +152,7 @@
    "team": "NFO",
    "position": "MID",
    "price": 7.9,
-   "owned": 12.9,
+   "owned": 13.5,
    "xp": [
     4.06,
     4.69,
@@ -184,7 +184,7 @@
    "team": "CHE",
    "position": "MID",
    "price": 8.1,
-   "owned": 46.6,
+   "owned": 43.6,
    "xp": [
     4.08,
     3.84,
@@ -216,7 +216,7 @@
    "team": "MUN",
    "position": "MID",
    "price": 11.6,
-   "owned": 20.0,
+   "owned": 20.7,
    "xp": [
     5.6,
     5.35,
@@ -248,7 +248,7 @@
    "team": "BHA",
    "position": "MID",
    "price": 6.4,
-   "owned": 48.0,
+   "owned": 47.3,
    "xp": [
     3.91,
     4.48,
@@ -279,8 +279,8 @@
    "name": "Wirtz",
    "team": "LIV",
    "position": "MID",
-   "price": 7.8,
-   "owned": 30.3,
+   "price": 7.9,
+   "owned": 32.1,
    "xp": [
     4.45,
     4.08,
@@ -298,7 +298,7 @@
     11.579
    ],
    "projected": 26.47,
-   "per_million": 3.394,
+   "per_million": 3.351,
    "minutes": 82.0,
    "fixture_score": 2.24,
    "availability": 1.0,
@@ -312,7 +312,7 @@
    "team": "LIV",
    "position": "DEF",
    "price": 6.5,
-   "owned": 15.9,
+   "owned": 15.8,
    "xp": [
     3.68,
     4.52,
@@ -344,7 +344,7 @@
    "team": "BRE",
    "position": "FWD",
    "price": 7.7,
-   "owned": 5.9,
+   "owned": 5.8,
    "xp": [
     3.9,
     3.33,
@@ -408,7 +408,7 @@
    "team": "ARS",
    "position": "MID",
    "price": 6.6,
-   "owned": 15.3,
+   "owned": 14.9,
    "xp": [
     3.42,
     3.94,
@@ -439,8 +439,8 @@
    "name": "Schade",
    "team": "BRE",
    "position": "MID",
-   "price": 6.0,
-   "owned": 8.7,
+   "price": 5.9,
+   "owned": 8.4,
    "xp": [
     3.8,
     3.46,
@@ -458,7 +458,7 @@
     16.933
    ],
    "projected": 25.59,
-   "per_million": 4.265,
+   "per_million": 4.337,
    "minutes": 69.23,
    "fixture_score": 1.68,
    "availability": 1.0,
@@ -471,8 +471,8 @@
    "name": "Evanilson",
    "team": "BOU",
    "position": "FWD",
-   "price": 6.7,
-   "owned": 31.9,
+   "price": 6.8,
+   "owned": 32.4,
    "xp": [
     4.12,
     3.16,
@@ -490,7 +490,7 @@
     9.921
    ],
    "projected": 25.41,
-   "per_million": 3.793,
+   "per_million": 3.737,
    "minutes": 81.0,
    "fixture_score": 2.29,
    "availability": 1.0,
@@ -504,7 +504,7 @@
    "team": "CHE",
    "position": "MID",
    "price": 9.6,
-   "owned": 19.5,
+   "owned": 17.7,
    "xp": [
     3.68,
     3.44,
@@ -568,7 +568,7 @@
    "team": "BOU",
    "position": "DEF",
    "price": 5.8,
-   "owned": 9.2,
+   "owned": 10.8,
    "xp": [
     4.53,
     3.31,
@@ -600,7 +600,7 @@
    "team": "BHA",
    "position": "GKP",
    "price": 4.8,
-   "owned": 25.9,
+   "owned": 26.0,
    "xp": [
     3.98,
     4.32,
@@ -632,7 +632,7 @@
    "team": "LIV",
    "position": "MID",
    "price": 6.8,
-   "owned": 17.3,
+   "owned": 17.4,
    "xp": [
     4.14,
     3.76,
@@ -696,7 +696,7 @@
    "team": "MUN",
    "position": "MID",
    "price": 7.7,
-   "owned": 13.7,
+   "owned": 13.6,
    "xp": [
     4.98,
     4.74,
@@ -728,7 +728,7 @@
    "team": "LIV",
    "position": "FWD",
    "price": 9.5,
-   "owned": 29.6,
+   "owned": 29.0,
    "xp": [
     4.19,
     3.49,
@@ -760,7 +760,7 @@
    "team": "LEE",
    "position": "DEF",
    "price": 5.3,
-   "owned": 11.5,
+   "owned": 12.5,
    "xp": [
     4.34,
     3.08,
@@ -792,7 +792,7 @@
    "team": "NFO",
    "position": "DEF",
    "price": 5.5,
-   "owned": 2.0,
+   "owned": 1.9,
    "xp": [
     3.29,
     4.1,
@@ -824,7 +824,7 @@
    "team": "HUL",
    "position": "GKP",
    "price": 4.7,
-   "owned": 14.1,
+   "owned": 14.0,
    "xp": [
     3.56,
     4.2,
@@ -856,7 +856,7 @@
    "team": "BRE",
    "position": "MID",
    "price": 6.2,
-   "owned": 0.7,
+   "owned": 0.8,
    "xp": [
     3.39,
     3.16,
@@ -888,7 +888,7 @@
    "team": "ARS",
    "position": "GKP",
    "price": 6.2,
-   "owned": 42.5,
+   "owned": 42.2,
    "xp": [
     3.75,
     3.62,
@@ -952,7 +952,7 @@
    "team": "BOU",
    "position": "DEF",
    "price": 5.2,
-   "owned": 6.2,
+   "owned": 7.2,
    "xp": [
     4.13,
     2.66,
@@ -984,7 +984,7 @@
    "team": "LEE",
    "position": "DEF",
    "price": 4.9,
-   "owned": 11.9,
+   "owned": 12.4,
    "xp": [
     4.59,
     2.73,
@@ -1016,7 +1016,7 @@
    "team": "ARS",
    "position": "DEF",
    "price": 5.7,
-   "owned": 42.8,
+   "owned": 41.5,
    "xp": [
     3.28,
     3.38,
@@ -1048,7 +1048,7 @@
    "team": "ARS",
    "position": "MID",
    "price": 7.4,
-   "owned": 11.8,
+   "owned": 11.7,
    "xp": [
     3.14,
     3.44,
@@ -1080,7 +1080,7 @@
    "team": "CHE",
    "position": "MID",
    "price": 6.5,
-   "owned": 3.9,
+   "owned": 3.8,
    "xp": [
     3.3,
     3.09,
@@ -1111,8 +1111,8 @@
    "name": "Barnes",
    "team": "NEW",
    "position": "MID",
-   "price": 6.2,
-   "owned": 17.3,
+   "price": 6.3,
+   "owned": 21.1,
    "xp": [
     4.09,
     4.04,
@@ -1130,7 +1130,7 @@
     8.126
    ],
    "projected": 22.21,
-   "per_million": 3.582,
+   "per_million": 3.525,
    "minutes": 72.7,
    "fixture_score": 3.24,
    "availability": 1.0,
@@ -1144,7 +1144,7 @@
    "team": "LEE",
    "position": "DEF",
    "price": 4.6,
-   "owned": 3.2,
+   "owned": 3.3,
    "xp": [
     4.23,
     2.9,
@@ -1208,7 +1208,7 @@
    "team": "LIV",
    "position": "DEF",
    "price": 5.2,
-   "owned": 7.1,
+   "owned": 7.0,
    "xp": [
     2.92,
     3.83,
@@ -1368,7 +1368,7 @@
    "team": "EVE",
    "position": "MID",
    "price": 6.7,
-   "owned": 6.9,
+   "owned": 7.0,
    "xp": [
     3.87,
     3.1,
@@ -1400,7 +1400,7 @@
    "team": "EVE",
    "position": "FWD",
    "price": 5.7,
-   "owned": 10.8,
+   "owned": 10.9,
    "xp": [
     3.86,
     3.06,
@@ -1463,7 +1463,7 @@
    "name": "Sels",
    "team": "NFO",
    "position": "GKP",
-   "price": 5.0,
+   "price": 4.9,
    "owned": 1.2,
    "xp": [
     3.22,
@@ -1482,7 +1482,7 @@
     3.988
    ],
    "projected": 21.29,
-   "per_million": 4.258,
+   "per_million": 4.345,
    "minutes": 89.74,
    "fixture_score": 3.02,
    "availability": 1.0,
@@ -1496,7 +1496,7 @@
    "team": "BRE",
    "position": "DEF",
    "price": 4.6,
-   "owned": 4.7,
+   "owned": 4.8,
    "xp": [
     2.98,
     3.45,
@@ -1528,7 +1528,7 @@
    "team": "EVE",
    "position": "GKP",
    "price": 5.5,
-   "owned": 8.2,
+   "owned": 8.3,
    "xp": [
     3.95,
     3.04,
@@ -1560,7 +1560,7 @@
    "team": "ARS",
    "position": "DEF",
    "price": 4.8,
-   "owned": 22.4,
+   "owned": 21.3,
    "xp": [
     3.33,
     3.28,
@@ -1623,8 +1623,8 @@
    "name": "Calvert-Lewin",
    "team": "LEE",
    "position": "FWD",
-   "price": 6.1,
-   "owned": 22.2,
+   "price": 6.2,
+   "owned": 23.9,
    "xp": [
     4.49,
     2.81,
@@ -1642,7 +1642,7 @@
     6.851
    ],
    "projected": 20.63,
-   "per_million": 3.382,
+   "per_million": 3.327,
    "minutes": 78.84,
    "fixture_score": 2.49,
    "availability": 1.0,
@@ -1720,7 +1720,7 @@
    "team": "LIV",
    "position": "GKP",
    "price": 5.5,
-   "owned": 5.0,
+   "owned": 4.9,
    "xp": [
     2.95,
     3.56,
@@ -1784,7 +1784,7 @@
    "team": "TOT",
    "position": "DEF",
    "price": 5.3,
-   "owned": 23.9,
+   "owned": 23.0,
    "xp": [
     3.49,
     3.8,
@@ -1816,7 +1816,7 @@
    "team": "MCI",
    "position": "MID",
    "price": 6.8,
-   "owned": 3.7,
+   "owned": 3.8,
    "xp": [
     2.86,
     4.12,
@@ -1848,7 +1848,7 @@
    "team": "HUL",
    "position": "MID",
    "price": 5.2,
-   "owned": 8.1,
+   "owned": 7.8,
    "xp": [
     3.17,
     3.46,
@@ -1879,8 +1879,8 @@
    "name": "Trafford",
    "team": "LEE",
    "position": "GKP",
-   "price": 5.1,
-   "owned": 10.6,
+   "price": 5.2,
+   "owned": 11.3,
    "xp": [
     3.46,
     3.04,
@@ -1898,7 +1898,7 @@
     3.824
    ],
    "projected": 20.08,
-   "per_million": 3.937,
+   "per_million": 3.862,
    "minutes": 67.21,
    "fixture_score": 2.49,
    "availability": 1.0,
@@ -1912,7 +1912,7 @@
    "team": "COV",
    "position": "MID",
    "price": 5.0,
-   "owned": 3.3,
+   "owned": 3.6,
    "xp": [
     3.58,
     3.63,
@@ -1944,7 +1944,7 @@
    "team": "BOU",
    "position": "GKP",
    "price": 4.5,
-   "owned": 3.7,
+   "owned": 3.8,
    "xp": [
     3.64,
     2.83,
@@ -2008,7 +2008,7 @@
    "team": "AVL",
    "position": "FWD",
    "price": 7.2,
-   "owned": 34.9,
+   "owned": 34.3,
    "xp": [
     4.24,
     3.42,
@@ -2072,7 +2072,7 @@
    "team": "AVL",
    "position": "MID",
    "price": 5.5,
-   "owned": 4.3,
+   "owned": 4.2,
    "xp": [
     4.32,
     3.36,
@@ -2104,7 +2104,7 @@
    "team": "EVE",
    "position": "DEF",
    "price": 5.5,
-   "owned": 2.3,
+   "owned": 2.4,
    "xp": [
     3.78,
     2.44,
@@ -2168,7 +2168,7 @@
    "team": "MCI",
    "position": "MID",
    "price": 7.6,
-   "owned": 23.2,
+   "owned": 22.2,
    "xp": [
     2.68,
     3.93,
@@ -2200,7 +2200,7 @@
    "team": "MUN",
    "position": "MID",
    "price": 7.7,
-   "owned": 5.0,
+   "owned": 4.9,
    "xp": [
     3.66,
     3.53,
@@ -2264,7 +2264,7 @@
    "team": "LEE",
    "position": "MID",
    "price": 5.3,
-   "owned": 0.7,
+   "owned": 0.8,
    "xp": [
     3.4,
     2.88,
@@ -2328,7 +2328,7 @@
    "team": "MCI",
    "position": "DEF",
    "price": 5.9,
-   "owned": 11.8,
+   "owned": 11.7,
    "xp": [
     2.17,
     3.33,
@@ -2424,7 +2424,7 @@
    "team": "NEW",
    "position": "GKP",
    "price": 5.0,
-   "owned": 1.4,
+   "owned": 1.6,
    "xp": [
     3.58,
     3.05,
@@ -2648,7 +2648,7 @@
    "team": "IPS",
    "position": "MID",
    "price": 5.5,
-   "owned": 1.2,
+   "owned": 1.1,
    "xp": [
     2.71,
     3.5,
@@ -2712,7 +2712,7 @@
    "team": "ARS",
    "position": "FWD",
    "price": 7.4,
-   "owned": 5.8,
+   "owned": 5.7,
    "xp": [
     2.3,
     2.68,
@@ -2840,7 +2840,7 @@
    "team": "MCI",
    "position": "MID",
    "price": 7.5,
-   "owned": 3.4,
+   "owned": 3.3,
    "xp": [
     2.5,
     3.46,
@@ -2968,7 +2968,7 @@
    "team": "MCI",
    "position": "GKP",
    "price": 5.4,
-   "owned": 6.6,
+   "owned": 6.5,
    "xp": [
     2.44,
     2.71,
@@ -3064,7 +3064,7 @@
    "team": "AVL",
    "position": "GKP",
    "price": 5.1,
-   "owned": 4.3,
+   "owned": 4.4,
    "xp": [
     3.08,
     2.83,
@@ -3096,7 +3096,7 @@
    "team": "HUL",
    "position": "DEF",
    "price": 4.2,
-   "owned": 11.7,
+   "owned": 11.6,
    "xp": [
     2.27,
     3.37,
@@ -3224,7 +3224,7 @@
    "team": "TOT",
    "position": "GKP",
    "price": 4.5,
-   "owned": 17.2,
+   "owned": 16.7,
    "xp": [
     2.85,
     3.01,
@@ -3288,7 +3288,7 @@
    "team": "AVL",
    "position": "MID",
    "price": 6.3,
-   "owned": 9.5,
+   "owned": 9.6,
    "xp": [
     3.56,
     2.83,
@@ -3415,8 +3415,8 @@
    "name": "Kostoulas",
    "team": "BHA",
    "position": "FWD",
-   "price": 5.6,
-   "owned": 6.1,
+   "price": 5.5,
+   "owned": 5.8,
    "xp": [
     2.43,
     2.68,
@@ -3434,7 +3434,7 @@
     7.881
    ],
    "projected": 16.32,
-   "per_million": 2.914,
+   "per_million": 2.967,
    "minutes": 53.78,
    "fixture_score": 1.77,
    "availability": 1.0,
@@ -3512,7 +3512,7 @@
    "team": "NEW",
    "position": "DEF",
    "price": 5.1,
-   "owned": 17.0,
+   "owned": 17.7,
    "xp": [
     3.6,
     2.83,
@@ -3608,7 +3608,7 @@
    "team": "MCI",
    "position": "DEF",
    "price": 5.5,
-   "owned": 1.8,
+   "owned": 1.7,
    "xp": [
     1.88,
     2.8,
@@ -3640,7 +3640,7 @@
    "team": "NEW",
    "position": "DEF",
    "price": 4.9,
-   "owned": 1.8,
+   "owned": 2.0,
    "xp": [
     3.51,
     2.8,
@@ -3672,7 +3672,7 @@
    "team": "IPS",
    "position": "FWD",
    "price": 5.4,
-   "owned": 2.5,
+   "owned": 2.4,
    "xp": [
     2.39,
     3.0,
@@ -3832,7 +3832,7 @@
    "team": "ARS",
    "position": "MID",
    "price": 6.2,
-   "owned": 1.2,
+   "owned": 1.3,
    "xp": [
     2.06,
     2.35,
@@ -3927,8 +3927,8 @@
    "name": "Egan",
    "team": "HUL",
    "position": "DEF",
-   "price": 4.0,
-   "owned": 5.4,
+   "price": 3.9,
+   "owned": 5.2,
    "xp": [
     2.13,
     3.13,
@@ -3946,7 +3946,7 @@
     3.923
    ],
    "projected": 15.5,
-   "per_million": 3.875,
+   "per_million": 3.974,
    "minutes": 77.97,
    "fixture_score": 3.39,
    "availability": 1.0,
@@ -4120,7 +4120,7 @@
    "team": "FUL",
    "position": "MID",
    "price": 5.3,
-   "owned": 2.1,
+   "owned": 2.0,
    "xp": [
     2.61,
     2.59,
@@ -4152,7 +4152,7 @@
    "team": "LEE",
    "position": "MID",
    "price": 5.8,
-   "owned": 2.7,
+   "owned": 3.0,
    "xp": [
     3.04,
     2.06,
@@ -4184,7 +4184,7 @@
    "team": "BRE",
    "position": "MID",
    "price": 5.3,
-   "owned": 4.9,
+   "owned": 4.8,
    "xp": [
     2.29,
     2.31,
@@ -4216,7 +4216,7 @@
    "team": "FUL",
    "position": "FWD",
    "price": 5.7,
-   "owned": 2.4,
+   "owned": 2.3,
    "xp": [
     2.53,
     2.62,
@@ -4280,7 +4280,7 @@
    "team": "HUL",
    "position": "MID",
    "price": 4.5,
-   "owned": 3.9,
+   "owned": 3.8,
    "xp": [
     2.35,
     2.58,
@@ -4568,7 +4568,7 @@
    "team": "COV",
    "position": "FWD",
    "price": 5.0,
-   "owned": 0.9,
+   "owned": 1.0,
    "xp": [
     2.5,
     2.5,
@@ -4760,7 +4760,7 @@
    "team": "TOT",
    "position": "DEF",
    "price": 5.0,
-   "owned": 3.8,
+   "owned": 3.7,
    "xp": [
     2.46,
     2.7,
@@ -4856,7 +4856,7 @@
    "team": "IPS",
    "position": "DEF",
    "price": 3.9,
-   "owned": 2.5,
+   "owned": 2.4,
    "xp": [
     2.46,
     2.88,
@@ -4952,7 +4952,7 @@
    "team": "TOT",
    "position": "DEF",
    "price": 4.3,
-   "owned": 3.0,
+   "owned": 2.9,
    "xp": [
     2.36,
     2.57,
@@ -4984,7 +4984,7 @@
    "team": "COV",
    "position": "DEF",
    "price": 4.0,
-   "owned": 6.6,
+   "owned": 6.5,
    "xp": [
     2.43,
     2.75,
@@ -5239,8 +5239,8 @@
    "name": "Kudus",
    "team": "TOT",
    "position": "MID",
-   "price": 6.6,
-   "owned": 1.6,
+   "price": 6.5,
+   "owned": 1.4,
    "xp": [
     2.14,
     2.24,
@@ -5258,7 +5258,7 @@
     2.125
    ],
    "projected": 13.03,
-   "per_million": 1.974,
+   "per_million": 2.005,
    "minutes": 55.14,
    "fixture_score": 3.44,
    "availability": 1.0,
@@ -5304,7 +5304,7 @@
    "team": "BOU",
    "position": "MID",
    "price": 5.9,
-   "owned": 1.1,
+   "owned": 1.2,
    "xp": [
     2.11,
     1.51,
@@ -5368,7 +5368,7 @@
    "team": "HUL",
    "position": "DEF",
    "price": 4.1,
-   "owned": 4.3,
+   "owned": 4.2,
    "xp": [
     1.67,
     2.56,
@@ -5912,7 +5912,7 @@
    "team": "NEW",
    "position": "FWD",
    "price": 5.8,
-   "owned": 6.5,
+   "owned": 6.4,
    "xp": [
     1.98,
     2.04,
@@ -6072,7 +6072,7 @@
    "team": "TOT",
    "position": "DEF",
    "price": 5.3,
-   "owned": 5.3,
+   "owned": 5.2,
    "xp": [
     1.93,
     2.12,
@@ -6136,7 +6136,7 @@
    "team": "AVL",
    "position": "DEF",
    "price": 4.4,
-   "owned": 0.4,
+   "owned": 0.5,
    "xp": [
     2.46,
     1.94,
@@ -6296,7 +6296,7 @@
    "team": "IPS",
    "position": "DEF",
    "price": 4.0,
-   "owned": 5.7,
+   "owned": 5.6,
    "xp": [
     1.81,
     2.53,
@@ -6520,7 +6520,7 @@
    "team": "TOT",
    "position": "FWD",
    "price": 5.8,
-   "owned": 1.2,
+   "owned": 1.1,
    "xp": [
     1.67,
     1.72,
@@ -6840,7 +6840,7 @@
    "team": "SUN",
    "position": "MID",
    "price": 4.4,
-   "owned": 0.2,
+   "owned": 0.3,
    "xp": [
     1.59,
     1.67,
@@ -7032,7 +7032,7 @@
    "team": "AVL",
    "position": "DEF",
    "price": 4.3,
-   "owned": 3.1,
+   "owned": 3.2,
    "xp": [
     2.17,
     1.74,
@@ -7256,7 +7256,7 @@
    "team": "NEW",
    "position": "MID",
    "price": 6.0,
-   "owned": 2.2,
+   "owned": 2.3,
    "xp": [
     1.74,
     1.68,
@@ -7288,7 +7288,7 @@
    "team": "HUL",
    "position": "DEF",
    "price": 4.0,
-   "owned": 2.0,
+   "owned": 1.9,
    "xp": [
     1.33,
     1.89,
@@ -7320,7 +7320,7 @@
    "team": "COV",
    "position": "DEF",
    "price": 3.9,
-   "owned": 6.4,
+   "owned": 6.3,
    "xp": [
     1.69,
     2.03,
@@ -7480,7 +7480,7 @@
    "team": "AVL",
    "position": "MID",
    "price": 5.5,
-   "owned": 0.1,
+   "owned": 0.2,
    "xp": [
     1.79,
     1.55,
@@ -7768,7 +7768,7 @@
    "team": "NFO",
    "position": "DEF",
    "price": 4.1,
-   "owned": 1.2,
+   "owned": 1.1,
    "xp": [
     1.14,
     1.57,
@@ -8056,7 +8056,7 @@
    "team": "CRY",
    "position": "DEF",
    "price": 4.3,
-   "owned": 3.7,
+   "owned": 3.5,
    "xp": [
     1.24,
     1.88,
@@ -8088,7 +8088,7 @@
    "team": "LEE",
    "position": "DEF",
    "price": 4.5,
-   "owned": 0.2,
+   "owned": 0.1,
    "xp": [
     1.55,
     1.08,
@@ -8119,7 +8119,7 @@
    "name": "Johnson",
    "team": "EVE",
    "position": "MID",
-   "price": 5.8,
+   "price": 5.7,
    "owned": 0.1,
    "xp": [
     1.49,
@@ -8138,7 +8138,7 @@
     2.189
    ],
    "projected": 8.21,
-   "per_million": 1.416,
+   "per_million": 1.44,
    "minutes": 43.75,
    "fixture_score": 3.42,
    "availability": 1.0,
@@ -8280,7 +8280,7 @@
    "team": "FUL",
    "position": "FWD",
    "price": 5.3,
-   "owned": 0.6,
+   "owned": 0.7,
    "xp": [
     1.37,
     1.39,
@@ -8663,7 +8663,7 @@
    "name": "Gallagher",
    "team": "TOT",
    "position": "MID",
-   "price": 5.3,
+   "price": 5.2,
    "owned": 0.2,
    "xp": [
     1.22,
@@ -8682,7 +8682,7 @@
     2.511
    ],
    "projected": 7.43,
-   "per_million": 1.402,
+   "per_million": 1.429,
    "minutes": 37.47,
    "fixture_score": 3.44,
    "availability": 1.0,
@@ -8792,7 +8792,7 @@
    "team": "MUN",
    "position": "DEF",
    "price": 4.8,
-   "owned": 0.4,
+   "owned": 0.5,
    "xp": [
     1.52,
     1.2,
@@ -9143,8 +9143,8 @@
    "name": "Alysson",
    "team": "AVL",
    "position": "MID",
-   "price": 4.9,
-   "owned": 1.5,
+   "price": 5.0,
+   "owned": 1.6,
    "xp": [
     1.36,
     1.14,
@@ -9162,7 +9162,7 @@
     2.072
    ],
    "projected": 6.63,
-   "per_million": 1.353,
+   "per_million": 1.326,
    "minutes": 32.97,
    "fixture_score": 3.14,
    "availability": 1.0,
@@ -9815,7 +9815,7 @@
    "name": "Dubravka",
    "team": "TOT",
    "position": "GKP",
-   "price": 3.9,
+   "price": 3.8,
    "owned": 13.3,
    "xp": [
     0.94,
@@ -9834,7 +9834,7 @@
     1.601
    ],
    "projected": 5.35,
-   "per_million": 1.372,
+   "per_million": 1.408,
    "minutes": 25.79,
    "fixture_score": 3.44,
    "availability": 1.0,
@@ -10583,7 +10583,7 @@
    "name": "Koumas",
    "team": "LIV",
    "position": "MID",
-   "price": 5.0,
+   "price": 4.9,
    "owned": 0.0,
    "xp": [
     0.63,
@@ -10602,7 +10602,7 @@
     2.234
    ],
    "projected": 3.79,
-   "per_million": 0.758,
+   "per_million": 0.773,
    "minutes": 12.85,
    "fixture_score": 2.24,
    "availability": 1.0,
@@ -11640,7 +11640,7 @@
    "team": "CRY",
    "position": "MID",
    "price": 4.2,
-   "owned": 5.0,
+   "owned": 5.1,
    "xp": [
     0.41,
     0.44,
@@ -12471,7 +12471,7 @@
    "name": "Jebbison",
    "team": "BOU",
    "position": "FWD",
-   "price": 5.0,
+   "price": 4.9,
    "owned": 0.1,
    "xp": [
     0.29,
@@ -12490,7 +12490,7 @@
     0.739
    ],
    "projected": 1.74,
-   "per_million": 0.348,
+   "per_million": 0.355,
    "minutes": 5.46,
    "fixture_score": 2.29,
    "availability": 1.0,
@@ -12887,7 +12887,7 @@
    "name": "Rowswell",
    "team": "TOT",
    "position": "DEF",
-   "price": 4.0,
+   "price": 3.9,
    "owned": 0.1,
    "xp": [
     0.28,
@@ -12906,7 +12906,7 @@
     0.489
    ],
    "projected": 1.61,
-   "per_million": 0.403,
+   "per_million": 0.413,
    "minutes": 5.43,
    "fixture_score": 3.44,
    "availability": 1.0,
@@ -14135,7 +14135,7 @@
    "name": "Forster",
    "team": "BOU",
    "position": "GKP",
-   "price": 4.0,
+   "price": 3.9,
    "owned": 3.0,
    "xp": [
     0.21,
@@ -14154,7 +14154,7 @@
     0.55
    ],
    "projected": 1.07,
-   "per_million": 0.268,
+   "per_million": 0.274,
    "minutes": 5.46,
    "fixture_score": 2.29,
    "availability": 1.0,
@@ -14871,7 +14871,7 @@
    "name": "Cresswell",
    "team": "LEE",
    "position": "MID",
-   "price": 4.5,
+   "price": 4.4,
    "owned": 0.1,
    "xp": [
     0.15,
@@ -14890,7 +14890,7 @@
     0.274
    ],
    "projected": 0.87,
-   "per_million": 0.193,
+   "per_million": 0.198,
    "minutes": 5.37,
    "fixture_score": 2.49,
    "availability": 1.0,
@@ -15831,7 +15831,7 @@
    "name": "Kusi-Asare",
    "team": "FUL",
    "position": "FWD",
-   "price": 4.3,
+   "price": 4.2,
    "owned": 3.7,
    "xp": [
     0.1,
@@ -15850,7 +15850,7 @@
     0.365
    ],
    "projected": 0.6,
-   "per_million": 0.14,
+   "per_million": 0.143,
    "minutes": 5.7,
    "fixture_score": 3.61,
    "availability": 1.0,
@@ -16407,7 +16407,7 @@
    "name": "T\u00f3th.A",
    "team": "BOU",
    "position": "MID",
-   "price": 4.9,
+   "price": 4.8,
    "owned": 0.0,
    "xp": [
     0.0,
@@ -16664,7 +16664,7 @@
    "team": "BRE",
    "position": "FWD",
    "price": 5.3,
-   "owned": 0.3,
+   "owned": 0.2,
    "xp": [
     0.0,
     0.0,
@@ -17272,7 +17272,7 @@
    "team": "CHE",
    "position": "FWD",
    "price": 7.5,
-   "owned": 24.1,
+   "owned": 23.8,
    "xp": [
     0.0,
     0.0,
@@ -17392,7 +17392,7 @@
    "availability": 0.0,
    "confidence": "low",
    "moved_club": false,
-   "note": "Unspecified injury - Unknown return date"
+   "note": "Thigh injury - Unknown return date"
   },
   {
    "id": 180,
@@ -17463,7 +17463,7 @@
    "name": "Eccles",
    "team": "COV",
    "position": "MID",
-   "price": 4.8,
+   "price": 4.7,
    "owned": 0.0,
    "xp": [
     0.0,
@@ -17848,7 +17848,7 @@
    "team": "EVE",
    "position": "DEF",
    "price": 6.1,
-   "owned": 11.9,
+   "owned": 11.5,
    "xp": [
     0.0,
     0.0,
@@ -18200,7 +18200,7 @@
    "team": "HUL",
    "position": "FWD",
    "price": 5.6,
-   "owned": 3.1,
+   "owned": 2.8,
    "xp": [
     0.0,
     0.0,
@@ -18903,8 +18903,8 @@
    "name": "Gakpo",
    "team": "LIV",
    "position": "MID",
-   "price": 7.1,
-   "owned": 5.0,
+   "price": 7.0,
+   "owned": 4.9,
    "xp": [
     0.0,
     0.0,
@@ -19544,7 +19544,7 @@
    "team": "NFO",
    "position": "FWD",
    "price": 5.3,
-   "owned": 1.6,
+   "owned": 1.5,
    "xp": [
     0.0,
     0.0,
@@ -20344,7 +20344,7 @@
    "team": "SUN",
    "position": "MID",
    "price": 5.6,
-   "owned": 2.2,
+   "owned": 2.1,
    "xp": [
     0.0,
     0.0,
@@ -20375,7 +20375,7 @@
    "name": "Xhaka",
    "team": "SUN",
    "position": "MID",
-   "price": 5.3,
+   "price": 5.2,
    "owned": 1.8,
    "xp": [
     0.0,
@@ -21263,12 +21263,12 @@
  },
  "squad": {
   "players": [
+   109,
    572,
-   57,
    115,
    4,
    356,
-   504,
+   330,
    332,
    68,
    480,
@@ -21287,10 +21287,10 @@
   ],
   "starters_by_gameweek": {
    "0": [
-    57,
+    109,
     115,
     4,
-    504,
+    330,
     332,
     68,
     480,
@@ -21300,41 +21300,41 @@
     249
    ],
    "1": [
-    572,
+    109,
     115,
     4,
     356,
-    504,
     68,
     480,
     15,
     94,
     127,
-    411
+    411,
+    79
    ],
    "2": [
-    57,
+    109,
     115,
     4,
     356,
-    504,
     68,
     480,
     15,
+    94,
     127,
     411,
     79
    ],
    "3": [
-    572,
+    109,
     115,
     4,
     356,
-    504,
     68,
     480,
     15,
     94,
+    127,
     411,
     249
    ],
@@ -21343,9 +21343,9 @@
     115,
     4,
     356,
-    504,
     68,
     480,
+    15,
     94,
     411,
     79,
@@ -21356,13 +21356,13 @@
     115,
     4,
     356,
-    504,
     68,
     480,
     15,
     94,
     127,
-    411
+    411,
+    79
    ]
   },
   "captain_by_gameweek": {
@@ -21374,7 +21374,7 @@
    "5": 115
   },
   "cost": 100.0,
-  "expected_points": 249.22,
+  "expected_points": 249.03,
   "status": "optimal"
  },
  "lineup": {
@@ -21431,16 +21431,16 @@
    "transfers": 2,
    "out": [
     229,
-    202
+    156
    ],
    "hit": 4,
-   "gross_gain": 11.03,
-   "net_gain": 7.03,
-   "uncertainty": 7.81,
+   "gross_gain": 10.62,
+   "net_gain": 6.62,
+   "uncertainty": 8.38,
    "note": "costs a hit",
    "in": [
     4,
-    332
+    94
    ]
   }
  ],
@@ -21448,34 +21448,34 @@
   {
    "chip": "wildcard",
    "action": "hold",
-   "best_gameweek": 19,
-   "best_value": 5.93,
-   "value_now": 0.1700000000000017,
-   "reason": "GW19 is the best of 6 weeks in view at 5.9; 19 weeks still unseen"
+   "best_gameweek": 20,
+   "best_value": 5.840000000000003,
+   "value_now": 1.1600000000000037,
+   "reason": "GW20 is the best of 6 weeks in view at 5.8; 19 weeks still unseen"
   },
   {
    "chip": "triple captain",
    "action": "hold",
-   "best_gameweek": 15,
+   "best_gameweek": 16,
    "best_value": 7.7,
    "value_now": 4.98,
-   "reason": "GW15 is the best of 6 weeks in view at 7.7; 19 weeks still unseen"
+   "reason": "GW16 is the best of 6 weeks in view at 7.7; 19 weeks still unseen"
   },
   {
    "chip": "bench boost",
    "action": "hold",
-   "best_gameweek": 15,
+   "best_gameweek": 16,
    "best_value": 5.6899999999999995,
    "value_now": 4.99,
-   "reason": "GW15 is the best of 6 weeks in view at 5.7; 19 weeks still unseen"
+   "reason": "GW16 is the best of 6 weeks in view at 5.7; 19 weeks still unseen"
   },
   {
    "chip": "free hit",
    "action": "hold",
-   "best_gameweek": 19,
+   "best_gameweek": 20,
    "best_value": 8.049999999999997,
    "value_now": 5.789999999999999,
-   "reason": "GW19 is the best of 6 weeks in view at 8.0; 19 weeks still unseen"
+   "reason": "GW20 is the best of 6 weeks in view at 8.0; 19 weeks still unseen"
   }
  ],
  "league": {
@@ -21483,28 +21483,28 @@
   "kind": "h2h",
   "name": "Cutting Edge Services",
   "match": {
-   "gameweek": 14,
-   "opponent": 3928279,
-   "opponent_name": "Couldn'tPresentACat",
-   "p_win": 0.341,
-   "p_draw": 0.0235,
-   "p_loss": 0.6355,
-   "my_mean": 55.5,
-   "their_mean": 60.5,
-   "expected_league_points": 1.05,
-   "shared_players": 3,
-   "my_differentials": 12,
-   "their_differentials": 12,
+   "gameweek": 15,
+   "opponent": 5029537,
+   "opponent_name": "Change Name",
+   "p_win": 0.303,
+   "p_draw": 0.019,
+   "p_loss": 0.678,
+   "my_mean": 55.4,
+   "their_mean": 62.9,
+   "expected_league_points": 0.93,
+   "shared_players": 7,
+   "my_differentials": 8,
+   "their_differentials": 8,
    "stance": "gamble",
-   "reason": "You are the underdog at 34%. A predictable gameweek loses this match; you need outcomes they do not share. Captain differently and take the players they do not own."
+   "reason": "You are the underdog at 30%. A predictable gameweek loses this match; you need outcomes they do not share. Captain differently and take the players they do not own."
   }
  },
  "lms": {
-  "gameweek": 14,
+  "gameweek": 15,
   "status": "alive",
-  "pick": "Leeds",
-  "pick_team": 13,
-  "reason": "Leeds home to Ipswich Town, 70% to survive (70% win, 20% draw \u2014 which does not). The strongest club on the board is also the right one to spend. Planning the whole route rather than taking the best team each week survives all 8 rounds 23% more often (6.6% against 5.4%).",
+  "pick": "Man City",
+  "pick_team": 15,
+  "reason": "Man City home to Chelsea, 69% to survive (69% win, 16% draw \u2014 which does not). The strongest club on the board is also the right one to spend. Planning the whole route rather than taking the best team each week survives all 8 rounds 23% more often (5.3% against 4.4%).",
   "rules": {
    "draw_survives": false,
    "lives": 1,
@@ -21515,97 +21515,86 @@
   "lives_left": 1,
   "options": [
    {
-    "team": 13,
-    "name": "Leeds",
-    "opponent": "Ipswich Town",
+    "team": 15,
+    "name": "Man City",
+    "opponent": "Chelsea",
     "home": true,
-    "win": 0.6979,
-    "draw": 0.202,
-    "survival": 0.6979,
-    "route_survival": 0.0659,
+    "win": 0.6888,
+    "draw": 0.1634,
+    "survival": 0.6888,
+    "route_survival": 0.0535,
     "cost": 0.0,
-    "crowd": 0.3086,
+    "crowd": 0.2957,
     "reserved_for": null
    },
    {
-    "team": 2,
-    "name": "Aston Villa",
-    "opponent": "Crystal Palace",
+    "team": 5,
+    "name": "Brighton",
+    "opponent": "Everton",
     "home": true,
-    "win": 0.6775,
-    "draw": 0.1812,
-    "survival": 0.6775,
-    "route_survival": 0.064,
-    "cost": 0.0292,
-    "crowd": 0.2351,
-    "reserved_for": null
+    "win": 0.6886,
+    "draw": 0.2134,
+    "survival": 0.6886,
+    "route_survival": 0.0391,
+    "cost": 0.2691,
+    "crowd": 0.2949,
+    "reserved_for": 16
    },
    {
     "team": 17,
     "name": "Newcastle",
-    "opponent": "Sunderland",
-    "home": true,
-    "win": 0.5368,
-    "draw": 0.2673,
-    "survival": 0.5368,
-    "route_survival": 0.0507,
-    "cost": 0.2308,
-    "crowd": 0.0466,
+    "opponent": "Ipswich Town",
+    "home": false,
+    "win": 0.4289,
+    "draw": 0.2464,
+    "survival": 0.4289,
+    "route_survival": 0.0333,
+    "cost": 0.3774,
+    "crowd": 0.0243,
     "reserved_for": null
    },
    {
-    "team": 16,
-    "name": "Man Utd",
-    "opponent": "Coventry City",
+    "team": 1,
+    "name": "Arsenal",
+    "opponent": "Bournemouth",
     "home": true,
-    "win": 0.5005,
-    "draw": 0.235,
-    "survival": 0.5005,
-    "route_survival": 0.0473,
-    "cost": 0.2829,
-    "crowd": 0.0348,
-    "reserved_for": null
+    "win": 0.5453,
+    "draw": 0.2712,
+    "survival": 0.5453,
+    "route_survival": 0.0284,
+    "cost": 0.4683,
+    "crowd": 0.0533,
+    "reserved_for": 17
    },
    {
-    "team": 3,
-    "name": "Bournemouth",
-    "opponent": "Hull City",
+    "team": 14,
+    "name": "Liverpool",
+    "opponent": "Leeds",
     "home": true,
-    "win": 0.5476,
-    "draw": 0.2745,
-    "survival": 0.5476,
-    "route_survival": 0.0379,
-    "cost": 0.4244,
-    "crowd": 0.0515,
-    "reserved_for": 18
+    "win": 0.4591,
+    "draw": 0.3161,
+    "survival": 0.4591,
+    "route_survival": 0.0276,
+    "cost": 0.4835,
+    "crowd": 0.028,
+    "reserved_for": 21
    },
    {
     "team": 4,
     "name": "Brentford",
-    "opponent": "Man City",
-    "home": true,
-    "win": 0.5124,
-    "draw": 0.2318,
-    "survival": 0.5124,
-    "route_survival": 0.0307,
-    "cost": 0.5348,
-    "crowd": 0.0381,
+    "opponent": "Fulham",
+    "home": false,
+    "win": 0.497,
+    "draw": 0.2806,
+    "survival": 0.497,
+    "route_survival": 0.0267,
+    "cost": 0.5006,
+    "crowd": 0.0355,
     "reserved_for": 19
    }
   ],
   "route": {
    "picks": [
-    {
-     "gameweek": 14,
-     "team": 13,
-     "name": "Leeds",
-     "opponent": "Ipswich Town",
-     "home": true,
-     "win": 0.6979,
-     "draw": 0.202,
-     "survival": 0.6979,
-     "doubled": false
-    },
     {
      "gameweek": 15,
      "team": 15,
@@ -21682,9 +21671,20 @@
      "draw": 0.123,
      "survival": 0.8208,
      "doubled": false
+    },
+    {
+     "gameweek": 22,
+     "team": 13,
+     "name": "Leeds",
+     "opponent": "Chelsea",
+     "home": true,
+     "win": 0.566,
+     "draw": 0.2443,
+     "survival": 0.566,
+     "doubled": false
     }
    ],
-   "survival": 0.0659,
+   "survival": 0.0535,
    "rounds": 8,
    "status": "optimal",
    "method": "planned",
@@ -21692,17 +21692,6 @@
   },
   "greedy": {
    "picks": [
-    {
-     "gameweek": 14,
-     "team": 13,
-     "name": "Leeds",
-     "opponent": "Ipswich Town",
-     "home": true,
-     "win": 0.6979,
-     "draw": 0.202,
-     "survival": 0.6979,
-     "doubled": false
-    },
     {
      "gameweek": 15,
      "team": 15,
@@ -21779,24 +21768,35 @@
      "draw": 0.1549,
      "survival": 0.7567,
      "doubled": false
+    },
+    {
+     "gameweek": 22,
+     "team": 13,
+     "name": "Leeds",
+     "opponent": "Chelsea",
+     "home": true,
+     "win": 0.566,
+     "draw": 0.2443,
+     "survival": 0.566,
+     "doubled": false
     }
    ],
-   "survival": 0.0537,
+   "survival": 0.0435,
    "rounds": 8,
    "status": "optimal",
    "method": "greedy",
    "note": ""
   },
-  "planning_gain": 0.0122,
-  "field_survival": 0.5514,
-  "crowd_note": "Modelled \u2014 no pool publishes its picks. Roughly 31% of a typical field lands on Leeds, so this is a pick with the crowd. About 45% of the field goes out this round, against your 30% \u2014 +15%. Early on that matters little, because a round that eliminates everybody is usually replayed; it matters most when the pool is down to a handful and you need the others to go out without you.",
+  "planning_gain": 0.0099,
+  "field_survival": 0.5555,
+  "crowd_note": "Modelled \u2014 no pool publishes its picks. Roughly 30% of a typical field lands on Man City, so this is a pick with the crowd. About 44% of the field goes out this round, against your 31% \u2014 +13%. Early on that matters little, because a round that eliminates everybody is usually replayed; it matters most when the pool is down to a handful and you need the others to go out without you.",
   "standing_pick": null,
   "standing_gameweek": null
  },
  "schedule": {
-  "phase": "full-solve",
-  "reason": "13h to the GW14 deadline \u2014 full solve",
-  "hours_remaining": 12.6
+  "phase": "sync",
+  "reason": "deadline passed 1h ago \u2014 read the squads that were actually picked",
+  "hours_remaining": 169.7
  },
  "manager": {
   "entry_id": 6674798,
@@ -21807,177 +21807,172 @@
    "captain": 411,
    "vice": 68,
    "starters": [
-    109,
-    504,
-    112,
+    497,
+    229,
     115,
-    102,
-    40,
+    112,
+    504,
     156,
+    40,
     427,
     68,
     411,
     79
    ],
    "bench": [
-    497,
-    229,
+    109,
+    102,
     106,
     202
    ],
-   "gameweek": 13
+   "gameweek": 14
   }
  },
  "review": {
-  "gameweek": 13,
-  "provisional": false,
-  "points": 50,
-  "verdict": "50 points, 8 of 15, +0.0 against a league average of 50.0. The league's scores ran from 39 to 64 this week, so a gap this size is an ordinary week \u2014 not a verdict on the picks.",
-  "league_position": 8,
-  "league_size": 15,
-  "league_mean": 50,
-  "league_spread": 7.8,
+  "gameweek": 14,
+  "provisional": true,
+  "points": 0,
+  "verdict": "No league to compare against this week.",
+  "league_position": 0,
+  "league_size": 0,
+  "league_mean": 0.0,
+  "league_spread": 0.0,
   "deviations": 0.0,
   "within_normal_variation": true,
-  "xi_points": 42,
-  "xi_projected": 45.1,
-  "points_on_bench": 2,
-  "auto_subs": 0,
+  "xi_points": 0,
+  "xi_projected": 38.8,
+  "points_on_bench": 0,
+  "auto_subs": 11,
   "captain": "Haaland",
-  "captain_points": 8,
+  "captain_points": 0,
   "captain_agreed": false,
-  "captain_cost": 2,
-  "best_starter": "Verbruggen",
-  "best_starter_points": 10,
+  "captain_cost": 0,
+  "best_starter": "Dubravka",
+  "best_starter_points": 0,
   "differentials": [
    {
-    "name": "Yarmoliuk",
-    "ownership": 0.4,
-    "points": 1
-   },
-   {
     "name": "Neto",
-    "ownership": 3.9,
-    "points": 4
+    "ownership": 3.8,
+    "points": 0
    }
   ],
   "picks": [
    {
-    "name": "Verbruggen",
+    "name": "Dubravka",
     "position": "GKP",
-    "points": 10,
+    "points": 0,
     "multiplier": 1,
-    "minutes": 90,
-    "ownership": 25.9,
-    "projected": 3.5
+    "minutes": 0,
+    "ownership": 13.3,
+    "projected": 0.94
    },
    {
-    "name": "Vuskovic",
+    "name": "Tarkowski",
     "position": "DEF",
-    "points": 5,
+    "points": 0,
     "multiplier": 1,
-    "minutes": 90,
-    "ownership": 11.3,
-    "projected": 2.34
+    "minutes": 0,
+    "ownership": 11.5,
+    "projected": 0.0
+   },
+   {
+    "name": "De Cuyper",
+    "position": "DEF",
+    "points": 0,
+    "multiplier": 1,
+    "minutes": 0,
+    "ownership": 51.4,
+    "projected": 4.35
    },
    {
     "name": "Van Hecke",
     "position": "DEF",
     "points": 0,
     "multiplier": 1,
-    "minutes": 45,
-    "ownership": 23.9,
-    "projected": 4.62
+    "minutes": 0,
+    "ownership": 23.0,
+    "projected": 3.49
    },
    {
-    "name": "De Cuyper",
+    "name": "Vuskovic",
     "position": "DEF",
-    "points": 5,
+    "points": 0,
     "multiplier": 1,
-    "minutes": 69,
-    "ownership": 51.5,
-    "projected": 3.72
-   },
-   {
-    "name": "Yarmoliuk",
-    "position": "MID",
-    "points": 1,
-    "multiplier": 1,
-    "minutes": 25,
-    "ownership": 0.4,
-    "projected": 1.26
-   },
-   {
-    "name": "Rogers",
-    "position": "MID",
-    "points": 2,
-    "multiplier": 1,
-    "minutes": 90,
-    "ownership": 46.6,
-    "projected": 6.75
+    "minutes": 0,
+    "ownership": 11.3,
+    "projected": 3.94
    },
    {
     "name": "Neto",
     "position": "MID",
-    "points": 4,
+    "points": 0,
     "multiplier": 1,
-    "minutes": 90,
-    "ownership": 3.9,
-    "projected": 5.11
+    "minutes": 0,
+    "ownership": 3.8,
+    "projected": 3.3
+   },
+   {
+    "name": "Rogers",
+    "position": "MID",
+    "points": 0,
+    "multiplier": 1,
+    "minutes": 0,
+    "ownership": 43.6,
+    "projected": 4.08
    },
    {
     "name": "Mbeumo",
     "position": "MID",
-    "points": 4,
+    "points": 0,
     "multiplier": 1,
-    "minutes": 45,
-    "ownership": 13.7,
-    "projected": 4.12
+    "minutes": 0,
+    "ownership": 13.6,
+    "projected": 4.98
    },
    {
     "name": "Tavernier",
     "position": "MID",
-    "points": 1,
+    "points": 0,
     "multiplier": 1,
-    "minutes": 28,
-    "ownership": 38.2,
-    "projected": 4.49
+    "minutes": 0,
+    "ownership": 39.2,
+    "projected": 4.65
    },
    {
     "name": "Haaland",
     "position": "FWD",
-    "points": 8,
+    "points": 0,
     "multiplier": 2,
-    "minutes": 90,
-    "ownership": 76.5,
-    "projected": 5.17
+    "minutes": 0,
+    "ownership": 76.6,
+    "projected": 4.92
    },
    {
     "name": "Evanilson",
     "position": "FWD",
-    "points": 2,
+    "points": 0,
     "multiplier": 1,
-    "minutes": 78,
-    "ownership": 31.9,
-    "projected": 4.06
+    "minutes": 0,
+    "ownership": 32.4,
+    "projected": 4.12
    },
    {
-    "name": "Dubravka",
+    "name": "Verbruggen",
     "position": "GKP",
     "points": 0,
     "multiplier": 0,
     "minutes": 0,
-    "ownership": 13.3,
-    "projected": 1.28
+    "ownership": 26.0,
+    "projected": 3.98
    },
    {
-    "name": "Tarkowski",
-    "position": "DEF",
+    "name": "Yarmoliuk",
+    "position": "MID",
     "points": 0,
     "multiplier": 0,
     "minutes": 0,
-    "ownership": 11.9,
-    "projected": 0.0
+    "ownership": 0.4,
+    "projected": 1.66
    },
    {
     "name": "Thiago",
@@ -21985,17 +21980,17 @@
     "points": 0,
     "multiplier": 0,
     "minutes": 0,
-    "ownership": 5.9,
-    "projected": 0.0
+    "ownership": 5.8,
+    "projected": 3.9
    },
    {
     "name": "Richards",
     "position": "DEF",
-    "points": 2,
+    "points": 0,
     "multiplier": 0,
-    "minutes": 90,
+    "minutes": 0,
     "ownership": 0.5,
-    "projected": 1.84
+    "projected": 2.39
    }
   ]
  }
