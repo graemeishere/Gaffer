@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-08T04:11:35+00:00",
+  "generated": "2026-12-08T14:12:22+00:00",
   "gameweek": 15,
   "deadline": "2026-12-12T13:30:00Z",
   "horizon": 6,
@@ -56,7 +56,7 @@
    "team": "BHA",
    "position": "DEF",
    "price": 5.7,
-   "owned": 52.3,
+   "owned": 52.4,
    "xp": [
     5.81,
     6.79,
@@ -88,7 +88,7 @@
    "team": "MUN",
    "position": "MID",
    "price": 11.6,
-   "owned": 20.5,
+   "owned": 20.6,
    "xp": [
     6.19,
     3.78,
@@ -120,7 +120,7 @@
    "team": "CHE",
    "position": "MID",
    "price": 8.0,
-   "owned": 43.4,
+   "owned": 43.3,
    "xp": [
     3.91,
     5.45,
@@ -152,7 +152,7 @@
    "team": "ARS",
    "position": "DEF",
    "price": 8.2,
-   "owned": 28.3,
+   "owned": 28.4,
    "xp": [
     4.61,
     5.38,
@@ -344,7 +344,7 @@
    "team": "SUN",
    "position": "DEF",
    "price": 5.3,
-   "owned": 1.4,
+   "owned": 1.5,
    "xp": [
     4.85,
     5.04,
@@ -376,7 +376,7 @@
    "team": "NFO",
    "position": "MID",
    "price": 8.0,
-   "owned": 14.1,
+   "owned": 14.2,
    "xp": [
     4.33,
     4.7,
@@ -600,7 +600,7 @@
    "team": "MUN",
    "position": "MID",
    "price": 7.7,
-   "owned": 13.3,
+   "owned": 13.2,
    "xp": [
     5.2,
     3.17,
@@ -1080,7 +1080,7 @@
    "team": "NEW",
    "position": "MID",
    "price": 6.4,
-   "owned": 21.4,
+   "owned": 21.5,
    "xp": [
     4.06,
     3.15,
@@ -1144,7 +1144,7 @@
    "team": "MUN",
    "position": "MID",
    "price": 7.7,
-   "owned": 5.8,
+   "owned": 5.9,
    "xp": [
     4.24,
     2.9,
@@ -1304,7 +1304,7 @@
    "team": "ARS",
    "position": "DEF",
    "price": 5.7,
-   "owned": 41.9,
+   "owned": 41.8,
    "xp": [
     3.38,
     3.98,
@@ -1656,7 +1656,7 @@
    "team": "LEE",
    "position": "DEF",
    "price": 4.9,
-   "owned": 11.8,
+   "owned": 11.7,
    "xp": [
     2.83,
     4.08,
@@ -1688,7 +1688,7 @@
    "team": "ARS",
    "position": "DEF",
    "price": 4.8,
-   "owned": 21.8,
+   "owned": 21.7,
    "xp": [
     3.3,
     3.64,
@@ -2392,7 +2392,7 @@
    "team": "AVL",
    "position": "FWD",
    "price": 7.1,
-   "owned": 33.3,
+   "owned": 33.2,
    "xp": [
     3.41,
     3.18,
@@ -3608,7 +3608,7 @@
    "team": "LEE",
    "position": "DEF",
    "price": 4.5,
-   "owned": 0.1,
+   "owned": 0.2,
    "xp": [
     2.27,
     3.13,
@@ -5560,7 +5560,7 @@
    "team": "CHE",
    "position": "FWD",
    "price": 4.9,
-   "owned": 1.1,
+   "owned": 1.2,
    "xp": [
     1.5,
     2.16,
@@ -6520,7 +6520,7 @@
    "team": "SUN",
    "position": "MID",
    "price": 4.4,
-   "owned": 0.2,
+   "owned": 0.3,
    "xp": [
     1.74,
     1.83,
@@ -9944,7 +9944,7 @@
    "team": "SUN",
    "position": "DEF",
    "price": 4.8,
-   "owned": 0.2,
+   "owned": 0.1,
    "xp": [
     0.98,
     0.94,
@@ -19096,7 +19096,7 @@
    "team": "LIV",
    "position": "MID",
    "price": 8.1,
-   "owned": 3.5,
+   "owned": 3.4,
    "xp": [
     0.0,
     0.0,
@@ -21859,8 +21859,8 @@
  },
  "schedule": {
   "phase": "idle",
-  "reason": "105h to the GW15 deadline \u2014 refresh prices and injuries only",
-  "hours_remaining": 105.3
+  "reason": "95h to the GW15 deadline \u2014 refresh prices and injuries only",
+  "hours_remaining": 95.3
  },
  "manager": {
   "entry_id": 6674798,
@@ -21959,7 +21959,7 @@
     "points": 6,
     "multiplier": 1,
     "minutes": 67,
-    "ownership": 52.3,
+    "ownership": 52.4,
     "projected": 4.35
    },
    {
@@ -21977,7 +21977,7 @@
     "points": 3,
     "multiplier": 1,
     "minutes": 90,
-    "ownership": 43.4,
+    "ownership": 43.3,
     "projected": 4.08
    },
    {
@@ -21995,7 +21995,7 @@
     "points": 2,
     "multiplier": 1,
     "minutes": 75,
-    "ownership": 13.3,
+    "ownership": 13.2,
     "projected": 4.98
    },
    {
