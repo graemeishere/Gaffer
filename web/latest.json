@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-15T11:57:45+00:00",
+  "generated": "2026-12-15T22:55:49+00:00",
   "gameweek": 16,
   "deadline": "2026-12-19T11:00:00Z",
   "horizon": 6,
@@ -14,7 +14,7 @@
  "counts": {
   "players_ranked": 646,
   "teams": 20,
-  "flagged": 163,
+  "flagged": 165,
   "moved_club": 180
  },
  "players": [
@@ -71,7 +71,7 @@
     14.08,
     12.489,
     15.01,
-    12.455
+    12.454
    ],
    "projected": 31.6,
    "per_million": 3.95,
@@ -120,7 +120,7 @@
    "team": "ARS",
    "position": "MID",
    "price": 6.6,
-   "owned": 15.8,
+   "owned": 16.1,
    "xp": [
     5.61,
     5.31,
@@ -152,7 +152,7 @@
    "team": "BOU",
    "position": "MID",
    "price": 6.9,
-   "owned": 36.8,
+   "owned": 36.9,
    "xp": [
     5.82,
     3.68,
@@ -199,7 +199,7 @@
     13.09,
     11.626,
     13.94,
-    11.611
+    11.61
    ],
    "projected": 28.45,
    "per_million": 2.995,
@@ -216,7 +216,7 @@
    "team": "ARS",
    "position": "DEF",
    "price": 8.3,
-   "owned": 29.5,
+   "owned": 29.6,
    "xp": [
     5.18,
     4.86,
@@ -248,7 +248,7 @@
    "team": "NFO",
    "position": "MID",
    "price": 8.0,
-   "owned": 16.2,
+   "owned": 16.1,
    "xp": [
     5.0,
     5.13,
@@ -280,7 +280,7 @@
    "team": "MUN",
    "position": "MID",
    "price": 11.7,
-   "owned": 20.9,
+   "owned": 20.8,
    "xp": [
     3.64,
     5.07,
@@ -292,7 +292,7 @@
    "var": [
     6.109,
     10.964,
-    12.266,
+    12.264,
     6.367,
     12.253,
     10.355
@@ -307,12 +307,44 @@
    "note": ""
   },
   {
+   "id": 366,
+   "name": "Wirtz",
+   "team": "LIV",
+   "position": "MID",
+   "price": 8.1,
+   "owned": 36.5,
+   "xp": [
+    4.13,
+    3.83,
+    4.14,
+    5.57,
+    4.36,
+    5.69
+   ],
+   "var": [
+    6.62,
+    5.561,
+    7.488,
+    12.314,
+    7.244,
+    13.016
+   ],
+   "projected": 27.72,
+   "per_million": 3.422,
+   "minutes": 80.4,
+   "fixture_score": 2.13,
+   "availability": 1.0,
+   "confidence": "high",
+   "moved_club": false,
+   "note": ""
+  },
+  {
    "id": 106,
    "name": "Thiago",
    "team": "BRE",
    "position": "FWD",
    "price": 7.7,
-   "owned": 7.3,
+   "owned": 7.4,
    "xp": [
     4.65,
     5.08,
@@ -339,44 +371,12 @@
    "note": ""
   },
   {
-   "id": 366,
-   "name": "Wirtz",
-   "team": "LIV",
-   "position": "MID",
-   "price": 8.1,
-   "owned": 36.4,
-   "xp": [
-    4.1,
-    3.81,
-    4.12,
-    5.54,
-    4.33,
-    5.65
-   ],
-   "var": [
-    6.58,
-    5.526,
-    7.442,
-    12.239,
-    7.2,
-    12.937
-   ],
-   "projected": 27.55,
-   "per_million": 3.401,
-   "minutes": 79.92,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "high",
-   "moved_club": false,
-   "note": ""
-  },
-  {
    "id": 124,
    "name": "Gro\u00df",
    "team": "BHA",
    "position": "MID",
    "price": 6.3,
-   "owned": 48.4,
+   "owned": 48.6,
    "xp": [
     5.84,
     4.12,
@@ -408,7 +408,7 @@
    "team": "BOU",
    "position": "FWD",
    "price": 6.7,
-   "owned": 31.1,
+   "owned": 31.2,
    "xp": [
     5.2,
     3.36,
@@ -442,24 +442,24 @@
    "price": 5.3,
    "owned": 1.6,
    "xp": [
-    5.0,
-    4.26,
+    5.04,
+    4.29,
+    4.18,
+    4.59,
     4.15,
-    4.55,
-    4.12,
-    3.38
+    3.41
    ],
    "var": [
-    8.026,
-    5.328,
-    5.842,
-    5.737,
-    5.121,
-    4.381
+    8.074,
+    5.36,
+    5.88,
+    5.769,
+    5.154,
+    4.412
    ],
-   "projected": 25.46,
-   "per_million": 4.804,
-   "minutes": 88.88,
+   "projected": 25.66,
+   "per_million": 4.842,
+   "minutes": 89.52,
    "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "high",
@@ -472,7 +472,7 @@
    "team": "BHA",
    "position": "DEF",
    "price": 5.5,
-   "owned": 13.6,
+   "owned": 13.7,
    "xp": [
     5.03,
     4.25,
@@ -507,7 +507,7 @@
    "owned": 14.3,
    "xp": [
     3.7,
-    4.19,
+    4.2,
     4.45,
     4.55,
     4.39,
@@ -515,14 +515,14 @@
    ],
    "var": [
     2.64,
-    4.009,
+    4.011,
     4.384,
-    4.469,
+    4.467,
     4.215,
     3.561
    ],
-   "projected": 25.27,
-   "per_million": 5.377,
+   "projected": 25.28,
+   "per_million": 5.379,
    "minutes": 90.0,
    "fixture_score": 3.18,
    "availability": 1.0,
@@ -536,7 +536,7 @@
    "team": "LEE",
    "position": "DEF",
    "price": 5.4,
-   "owned": 13.0,
+   "owned": 13.1,
    "xp": [
     4.79,
     3.65,
@@ -600,7 +600,7 @@
    "team": "BRE",
    "position": "MID",
    "price": 5.6,
-   "owned": 3.2,
+   "owned": 3.3,
    "xp": [
     4.28,
     4.5,
@@ -632,7 +632,7 @@
    "team": "CHE",
    "position": "MID",
    "price": 6.5,
-   "owned": 4.4,
+   "owned": 4.5,
    "xp": [
     4.01,
     4.3,
@@ -647,7 +647,7 @@
     9.165,
     8.162,
     9.742,
-    8.178
+    8.177
    ],
    "projected": 25.13,
    "per_million": 3.866,
@@ -691,12 +691,44 @@
    "note": ""
   },
   {
+   "id": 368,
+   "name": "Szoboszlai",
+   "team": "LIV",
+   "position": "MID",
+   "price": 6.9,
+   "owned": 17.6,
+   "xp": [
+    3.71,
+    3.42,
+    3.73,
+    5.01,
+    3.88,
+    5.12
+   ],
+   "var": [
+    6.092,
+    5.072,
+    6.912,
+    11.428,
+    6.628,
+    12.092
+   ],
+   "projected": 24.87,
+   "per_million": 3.604,
+   "minutes": 74.73,
+   "fixture_score": 2.13,
+   "availability": 1.0,
+   "confidence": "high",
+   "moved_club": false,
+   "note": ""
+  },
+  {
    "id": 60,
    "name": "Hill",
    "team": "BOU",
    "position": "DEF",
    "price": 5.9,
-   "owned": 10.8,
+   "owned": 11.0,
    "xp": [
     4.86,
     3.95,
@@ -723,38 +755,6 @@
    "note": ""
   },
   {
-   "id": 368,
-   "name": "Szoboszlai",
-   "team": "LIV",
-   "position": "MID",
-   "price": 6.9,
-   "owned": 17.6,
-   "xp": [
-    3.69,
-    3.4,
-    3.71,
-    4.98,
-    3.85,
-    5.09
-   ],
-   "var": [
-    6.055,
-    5.041,
-    6.869,
-    11.358,
-    6.587,
-    12.018
-   ],
-   "projected": 24.72,
-   "per_million": 3.583,
-   "minutes": 74.28,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "high",
-   "moved_club": false,
-   "note": ""
-  },
-  {
    "id": 166,
    "name": "N.Jackson",
    "team": "AVL",
@@ -772,7 +772,7 @@
    "var": [
     8.291,
     5.751,
-    6.614,
+    6.616,
     6.686,
     6.764,
     11.513
@@ -792,7 +792,7 @@
    "team": "MUN",
    "position": "MID",
    "price": 7.6,
-   "owned": 12.4,
+   "owned": 12.3,
    "xp": [
     3.15,
     4.4,
@@ -804,7 +804,7 @@
    "var": [
     6.191,
     11.234,
-    12.606,
+    12.605,
     6.475,
     12.644,
     10.723
@@ -856,26 +856,26 @@
    "team": "LIV",
    "position": "FWD",
    "price": 9.3,
-   "owned": 26.9,
+   "owned": 26.7,
    "xp": [
-    3.35,
-    3.11,
-    3.58,
-    4.8,
-    3.55,
-    4.97
+    3.36,
+    3.12,
+    3.59,
+    4.82,
+    3.57,
+    5.0
    ],
    "var": [
-    6.025,
-    4.99,
-    6.969,
-    11.562,
-    6.574,
-    12.269
+    6.063,
+    5.021,
+    7.011,
+    11.633,
+    6.613,
+    12.344
    ],
-   "projected": 23.36,
-   "per_million": 2.512,
-   "minutes": 68.22,
+   "projected": 23.46,
+   "per_million": 2.523,
+   "minutes": 68.63,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "high",
@@ -984,7 +984,7 @@
    "team": "BRE",
    "position": "MID",
    "price": 6.3,
-   "owned": 2.3,
+   "owned": 2.4,
    "xp": [
     3.84,
     4.07,
@@ -1041,6 +1041,38 @@
    "confidence": "high",
    "moved_club": false,
    "note": ""
+  },
+  {
+   "id": 362,
+   "name": "Jacquet",
+   "team": "LIV",
+   "position": "DEF",
+   "price": 5.2,
+   "owned": 7.9,
+   "xp": [
+    3.92,
+    3.38,
+    2.91,
+    4.29,
+    3.75,
+    4.12
+   ],
+   "var": [
+    5.751,
+    4.985,
+    4.781,
+    7.461,
+    5.743,
+    7.521
+   ],
+   "projected": 22.37,
+   "per_million": 4.302,
+   "minutes": 84.68,
+   "fixture_score": 2.13,
+   "availability": 1.0,
+   "confidence": "medium",
+   "moved_club": true,
+   "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
    "id": 332,
@@ -1107,44 +1139,12 @@
    "note": ""
   },
   {
-   "id": 362,
-   "name": "Jacquet",
-   "team": "LIV",
-   "position": "DEF",
-   "price": 5.2,
-   "owned": 7.9,
-   "xp": [
-    3.9,
-    3.36,
-    2.89,
-    4.27,
-    3.72,
-    4.09
-   ],
-   "var": [
-    5.731,
-    4.963,
-    4.756,
-    7.431,
-    5.719,
-    7.488
-   ],
-   "projected": 22.23,
-   "per_million": 4.275,
-   "minutes": 84.17,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "medium",
-   "moved_club": true,
-   "note": "new club \u2014 prior stats earned elsewhere"
-  },
-  {
    "id": 249,
    "name": "Barry",
    "team": "EVE",
    "position": "FWD",
    "price": 5.7,
-   "owned": 11.4,
+   "owned": 11.3,
    "xp": [
     3.41,
     3.97,
@@ -1176,7 +1176,7 @@
    "team": "BOU",
    "position": "DEF",
    "price": 5.2,
-   "owned": 6.4,
+   "owned": 6.5,
    "xp": [
     4.57,
     3.42,
@@ -1251,7 +1251,7 @@
    ],
    "var": [
     4.665,
-    6.313,
+    6.311,
     5.382,
     3.429,
     6.463,
@@ -1304,7 +1304,7 @@
    "team": "NEW",
    "position": "MID",
    "price": 6.5,
-   "owned": 24.3,
+   "owned": 24.2,
    "xp": [
     3.06,
     3.49,
@@ -1434,24 +1434,24 @@
    "price": 5.5,
    "owned": 4.9,
    "xp": [
-    3.65,
-    3.36,
-    3.03,
-    3.71,
-    3.54,
-    3.57
+    3.67,
+    3.37,
+    3.04,
+    3.73,
+    3.55,
+    3.59
    ],
    "var": [
-    3.892,
-    3.401,
-    2.595,
-    3.959,
-    3.713,
-    3.779
+    3.903,
+    3.414,
+    2.608,
+    3.97,
+    3.726,
+    3.791
    ],
-   "projected": 20.86,
-   "per_million": 3.793,
-   "minutes": 79.52,
+   "projected": 20.95,
+   "per_million": 3.809,
+   "minutes": 80.01,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "high",
@@ -1469,20 +1469,20 @@
     3.71,
     3.54,
     3.37,
-    3.72,
+    3.71,
     3.44,
     3.08
    ],
    "var": [
-    3.559,
-    3.177,
+    3.558,
+    3.176,
     2.714,
-    3.584,
+    3.583,
     2.988,
-    1.59
+    1.589
    ],
-   "projected": 20.86,
-   "per_million": 4.346,
+   "projected": 20.85,
+   "per_million": 4.344,
    "minutes": 90.0,
    "fixture_score": 3.32,
    "availability": 1.0,
@@ -1528,7 +1528,7 @@
    "team": "LEE",
    "position": "FWD",
    "price": 6.4,
-   "owned": 26.7,
+   "owned": 26.8,
    "xp": [
     3.73,
     3.55,
@@ -1592,7 +1592,7 @@
    "team": "BHA",
    "position": "MID",
    "price": 5.3,
-   "owned": 1.8,
+   "owned": 1.7,
    "xp": [
     4.19,
     3.17,
@@ -1699,7 +1699,7 @@
    ],
    "var": [
     3.092,
-    3.889,
+    3.888,
     2.259,
     2.925,
     2.763,
@@ -1733,7 +1733,7 @@
     4.122,
     6.209,
     4.176,
-    3.358,
+    3.36,
     6.137,
     5.187
    ],
@@ -1763,7 +1763,7 @@
    ],
    "var": [
     1.892,
-    2.522,
+    2.521,
     2.08,
     1.425,
     2.499,
@@ -1816,7 +1816,7 @@
    "team": "ARS",
    "position": "DEF",
    "price": 4.6,
-   "owned": 18.9,
+   "owned": 18.7,
    "xp": [
     3.48,
     3.29,
@@ -1858,12 +1858,12 @@
     3.26
    ],
    "var": [
-    1.618,
+    1.617,
     0.846,
     1.136,
     0.449,
     0.748,
-    0.782
+    0.783
    ],
    "projected": 19.63,
    "per_million": 4.006,
@@ -1914,24 +1914,24 @@
    "price": 5.5,
    "owned": 5.5,
    "xp": [
-    3.32,
-    2.85,
-    2.54,
-    3.82,
-    3.2,
-    3.71
+    3.34,
+    2.87,
+    2.55,
+    3.84,
+    3.22,
+    3.73
    ],
    "var": [
-    6.217,
-    5.213,
-    5.328,
-    8.72,
-    6.211,
-    8.831
+    6.245,
+    5.24,
+    5.357,
+    8.763,
+    6.242,
+    8.877
    ],
-   "projected": 19.44,
-   "per_million": 3.535,
-   "minutes": 72.12,
+   "projected": 19.55,
+   "per_million": 3.555,
+   "minutes": 72.56,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "medium",
@@ -2104,25 +2104,25 @@
    "team": "HUL",
    "position": "MID",
    "price": 5.1,
-   "owned": 7.6,
+   "owned": 7.5,
    "xp": [
     2.94,
     3.17,
     3.14,
-    3.44,
+    3.43,
     3.28,
     2.94
    ],
    "var": [
     4.125,
-    4.436,
+    4.437,
     3.921,
-    4.887,
+    4.885,
     4.398,
     3.695
    ],
-   "projected": 18.91,
-   "per_million": 3.708,
+   "projected": 18.9,
+   "per_million": 3.706,
    "minutes": 73.27,
    "fixture_score": 3.18,
    "availability": 1.0,
@@ -2243,7 +2243,7 @@
    ],
    "var": [
     3.959,
-    5.347,
+    5.346,
     3.621,
     3.396,
     4.426,
@@ -2339,9 +2339,9 @@
    ],
    "var": [
     3.108,
-    4.406,
+    4.407,
     4.603,
-    4.828,
+    4.827,
     4.42,
     3.755
    ],
@@ -2419,6 +2419,70 @@
    "note": ""
   },
   {
+   "id": 534,
+   "name": "Hume",
+   "team": "SUN",
+   "position": "DEF",
+   "price": 4.1,
+   "owned": 2.0,
+   "xp": [
+    3.84,
+    3.06,
+    2.98,
+    3.34,
+    2.93,
+    2.24
+   ],
+   "var": [
+    8.537,
+    5.517,
+    6.178,
+    5.93,
+    5.321,
+    4.695
+   ],
+   "projected": 18.39,
+   "per_million": 4.485,
+   "minutes": 86.84,
+   "fixture_score": 3.32,
+   "availability": 1.0,
+   "confidence": "high",
+   "moved_club": false,
+   "note": ""
+  },
+  {
+   "id": 367,
+   "name": "Gakpo",
+   "team": "LIV",
+   "position": "MID",
+   "price": 7.0,
+   "owned": 4.7,
+   "xp": [
+    2.76,
+    2.54,
+    2.78,
+    3.67,
+    2.84,
+    3.76
+   ],
+   "var": [
+    4.558,
+    3.818,
+    5.12,
+    8.29,
+    4.894,
+    8.755
+   ],
+   "projected": 18.35,
+   "per_million": 2.621,
+   "minutes": 57.48,
+   "fixture_score": 2.13,
+   "availability": 1.0,
+   "confidence": "high",
+   "moved_club": false,
+   "note": ""
+  },
+  {
    "id": 53,
    "name": "Manzambi",
    "team": "AVL",
@@ -2436,7 +2500,7 @@
    "var": [
     7.35,
     5.442,
-    6.097,
+    6.098,
     6.112,
     6.218,
     9.966
@@ -2471,7 +2535,7 @@
     2.07,
     2.289,
     1.931,
-    2.939
+    2.938
    ],
    "projected": 18.34,
    "per_million": 3.743,
@@ -2481,70 +2545,6 @@
    "confidence": "medium",
    "moved_club": true,
    "note": "new club \u2014 prior stats earned elsewhere"
-  },
-  {
-   "id": 534,
-   "name": "Hume",
-   "team": "SUN",
-   "position": "DEF",
-   "price": 4.1,
-   "owned": 2.0,
-   "xp": [
-    3.81,
-    3.04,
-    2.96,
-    3.32,
-    2.91,
-    2.22
-   ],
-   "var": [
-    8.485,
-    5.484,
-    6.137,
-    5.897,
-    5.287,
-    4.662
-   ],
-   "projected": 18.26,
-   "per_million": 4.454,
-   "minutes": 86.22,
-   "fixture_score": 3.32,
-   "availability": 1.0,
-   "confidence": "high",
-   "moved_club": false,
-   "note": ""
-  },
-  {
-   "id": 367,
-   "name": "Gakpo",
-   "team": "LIV",
-   "position": "MID",
-   "price": 7.0,
-   "owned": 4.7,
-   "xp": [
-    2.74,
-    2.52,
-    2.76,
-    3.65,
-    2.82,
-    3.74
-   ],
-   "var": [
-    4.55,
-    3.814,
-    5.109,
-    8.258,
-    4.884,
-    8.721
-   ],
-   "projected": 18.23,
-   "per_million": 2.604,
-   "minutes": 57.13,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "high",
-   "moved_club": false,
-   "note": ""
   },
   {
    "id": 43,
@@ -2564,7 +2564,7 @@
    "var": [
     2.014,
     3.292,
-    3.619,
+    3.618,
     2.07,
     3.551,
     2.999
@@ -2627,7 +2627,7 @@
    ],
    "var": [
     3.241,
-    4.236,
+    4.235,
     2.568,
     2.947,
     3.151,
@@ -2637,6 +2637,38 @@
    "per_million": 2.92,
    "minutes": 74.35,
    "fixture_score": 3.16,
+   "availability": 1.0,
+   "confidence": "high",
+   "moved_club": false,
+   "note": ""
+  },
+  {
+   "id": 358,
+   "name": "Kerkez",
+   "team": "LIV",
+   "position": "DEF",
+   "price": 5.2,
+   "owned": 1.8,
+   "xp": [
+    3.16,
+    2.72,
+    2.29,
+    3.39,
+    3.0,
+    3.23
+   ],
+   "var": [
+    4.547,
+    3.868,
+    3.372,
+    5.405,
+    4.405,
+    5.309
+   ],
+   "projected": 17.79,
+   "per_million": 3.421,
+   "minutes": 74.28,
+   "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "high",
    "moved_club": false,
@@ -2675,44 +2707,12 @@
    "note": ""
   },
   {
-   "id": 358,
-   "name": "Kerkez",
-   "team": "LIV",
-   "position": "DEF",
-   "price": 5.2,
-   "owned": 1.8,
-   "xp": [
-    3.14,
-    2.71,
-    2.29,
-    3.37,
-    2.99,
-    3.22
-   ],
-   "var": [
-    4.53,
-    3.85,
-    3.354,
-    5.384,
-    4.386,
-    5.285
-   ],
-   "projected": 17.72,
-   "per_million": 3.408,
-   "minutes": 73.83,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "high",
-   "moved_club": false,
-   "note": ""
-  },
-  {
    "id": 496,
    "name": "Kinsky",
    "team": "TOT",
    "position": "GKP",
    "price": 4.5,
-   "owned": 17.3,
+   "owned": 17.2,
    "xp": [
     2.82,
     2.99,
@@ -2963,6 +2963,38 @@
    "note": ""
   },
   {
+   "id": 372,
+   "name": "Mac Allister",
+   "team": "LIV",
+   "position": "MID",
+   "price": 5.4,
+   "owned": 1.1,
+   "xp": [
+    2.66,
+    2.49,
+    2.59,
+    3.25,
+    2.71,
+    3.29
+   ],
+   "var": [
+    2.793,
+    2.325,
+    3.108,
+    5.141,
+    3.02,
+    5.425
+   ],
+   "projected": 16.99,
+   "per_million": 3.146,
+   "minutes": 69.73,
+   "fixture_score": 2.13,
+   "availability": 1.0,
+   "confidence": "high",
+   "moved_club": false,
+   "note": ""
+  },
+  {
    "id": 650,
    "name": "Affengruber",
    "team": "FUL",
@@ -2993,38 +3025,6 @@
    "confidence": "medium",
    "moved_club": true,
    "note": "new club \u2014 prior stats earned elsewhere"
-  },
-  {
-   "id": 372,
-   "name": "Mac Allister",
-   "team": "LIV",
-   "position": "MID",
-   "price": 5.4,
-   "owned": 1.1,
-   "xp": [
-    2.64,
-    2.48,
-    2.58,
-    3.23,
-    2.7,
-    3.27
-   ],
-   "var": [
-    2.777,
-    2.311,
-    3.089,
-    5.11,
-    3.001,
-    5.392
-   ],
-   "projected": 16.9,
-   "per_million": 3.13,
-   "minutes": 69.31,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "high",
-   "moved_club": false,
-   "note": ""
   },
   {
    "id": 397,
@@ -3224,7 +3224,7 @@
    "team": "MCI",
    "position": "MID",
    "price": 7.5,
-   "owned": 19.3,
+   "owned": 19.2,
    "xp": [
     2.79,
     2.86,
@@ -3256,12 +3256,12 @@
    "team": "HUL",
    "position": "DEF",
    "price": 4.2,
-   "owned": 11.8,
+   "owned": 11.9,
    "xp": [
     2.1,
     2.84,
     3.07,
-    3.11,
+    3.1,
     2.88,
     2.52
    ],
@@ -3269,12 +3269,12 @@
     3.299,
     4.584,
     4.737,
-    5.023,
+    5.022,
     4.577,
     3.883
    ],
-   "projected": 16.52,
-   "per_million": 3.933,
+   "projected": 16.51,
+   "per_million": 3.931,
    "minutes": 74.74,
    "fixture_score": 3.18,
    "availability": 1.0,
@@ -3411,6 +3411,38 @@
    "note": ""
   },
   {
+   "id": 536,
+   "name": "Reinildo",
+   "team": "SUN",
+   "position": "DEF",
+   "price": 4.4,
+   "owned": 0.2,
+   "xp": [
+    3.13,
+    2.79,
+    2.52,
+    3.09,
+    2.67,
+    1.83
+   ],
+   "var": [
+    3.743,
+    3.179,
+    2.808,
+    3.592,
+    3.007,
+    1.693
+   ],
+   "projected": 16.03,
+   "per_million": 3.643,
+   "minutes": 88.99,
+   "fixture_score": 3.32,
+   "availability": 1.0,
+   "confidence": "high",
+   "moved_club": false,
+   "note": ""
+  },
+  {
    "id": 98,
    "name": "Janelt",
    "team": "BRE",
@@ -3539,44 +3571,12 @@
    "note": ""
   },
   {
-   "id": 536,
-   "name": "Reinildo",
-   "team": "SUN",
-   "position": "DEF",
-   "price": 4.4,
-   "owned": 0.2,
-   "xp": [
-    3.1,
-    2.77,
-    2.5,
-    3.07,
-    2.65,
-    1.82
-   ],
-   "var": [
-    3.727,
-    3.163,
-    2.792,
-    3.576,
-    2.991,
-    1.682
-   ],
-   "projected": 15.91,
-   "per_million": 3.616,
-   "minutes": 88.35,
-   "fixture_score": 3.32,
-   "availability": 1.0,
-   "confidence": "high",
-   "moved_club": false,
-   "note": ""
-  },
-  {
    "id": 138,
    "name": "Kostoulas",
    "team": "BHA",
    "position": "FWD",
    "price": 5.4,
-   "owned": 5.2,
+   "owned": 5.3,
    "xp": [
     3.24,
     2.41,
@@ -3901,7 +3901,7 @@
     1.86,
     2.67,
     2.96,
-    2.95,
+    2.94,
     2.72,
     2.35
    ],
@@ -3909,12 +3909,12 @@
     2.789,
     4.08,
     4.352,
-    4.431,
+    4.43,
     4.106,
     3.541
    ],
-   "projected": 15.51,
-   "per_million": 3.878,
+   "projected": 15.5,
+   "per_million": 3.875,
    "minutes": 77.91,
    "fixture_score": 3.18,
    "availability": 1.0,
@@ -3987,6 +3987,70 @@
    "note": "rotation risk"
   },
   {
+   "id": 627,
+   "name": "Barcola",
+   "team": "LIV",
+   "position": "MID",
+   "price": 8.0,
+   "owned": 2.5,
+   "xp": [
+    2.23,
+    2.0,
+    2.25,
+    3.17,
+    2.31,
+    3.26
+   ],
+   "var": [
+    5.246,
+    4.424,
+    5.877,
+    9.37,
+    5.606,
+    9.888
+   ],
+   "projected": 15.22,
+   "per_million": 1.903,
+   "minutes": 59.16,
+   "fixture_score": 2.13,
+   "availability": 1.0,
+   "confidence": "medium",
+   "moved_club": true,
+   "note": "new club \u2014 prior stats earned elsewhere"
+  },
+  {
+   "id": 552,
+   "name": "Brobbey",
+   "team": "SUN",
+   "position": "FWD",
+   "price": 5.6,
+   "owned": 3.3,
+   "xp": [
+    3.18,
+    2.31,
+    2.65,
+    2.3,
+    2.26,
+    2.49
+   ],
+   "var": [
+    7.524,
+    4.074,
+    5.496,
+    4.064,
+    4.007,
+    4.933
+   ],
+   "projected": 15.19,
+   "per_million": 2.713,
+   "minutes": 58.98,
+   "fixture_score": 3.32,
+   "availability": 1.0,
+   "confidence": "medium",
+   "moved_club": false,
+   "note": ""
+  },
+  {
    "id": 502,
    "name": "Robertson",
    "team": "TOT",
@@ -4051,38 +4115,6 @@
    "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
-   "id": 627,
-   "name": "Barcola",
-   "team": "LIV",
-   "position": "MID",
-   "price": 8.0,
-   "owned": 2.6,
-   "xp": [
-    2.22,
-    1.99,
-    2.23,
-    3.15,
-    2.29,
-    3.24
-   ],
-   "var": [
-    5.229,
-    4.413,
-    5.857,
-    9.328,
-    5.588,
-    9.843
-   ],
-   "projected": 15.12,
-   "per_million": 1.89,
-   "minutes": 58.8,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "medium",
-   "moved_club": true,
-   "note": "new club \u2014 prior stats earned elsewhere"
-  },
-  {
    "id": 503,
    "name": "Van de Ven",
    "team": "TOT",
@@ -4098,7 +4130,7 @@
     2.92
    ],
    "var": [
-    3.706,
+    3.707,
     4.75,
     3.891,
     3.226,
@@ -4143,38 +4175,6 @@
    "fixture_score": 2.7,
    "availability": 1.0,
    "confidence": "high",
-   "moved_club": false,
-   "note": ""
-  },
-  {
-   "id": 552,
-   "name": "Brobbey",
-   "team": "SUN",
-   "position": "FWD",
-   "price": 5.6,
-   "owned": 3.3,
-   "xp": [
-    3.16,
-    2.29,
-    2.63,
-    2.28,
-    2.24,
-    2.47
-   ],
-   "var": [
-    7.491,
-    4.066,
-    5.477,
-    4.056,
-    3.997,
-    4.918
-   ],
-   "projected": 15.07,
-   "per_million": 2.691,
-   "minutes": 58.56,
-   "fixture_score": 3.32,
-   "availability": 1.0,
-   "confidence": "medium",
    "moved_club": false,
    "note": ""
   },
@@ -4371,38 +4371,6 @@
    "note": ""
   },
   {
-   "id": 428,
-   "name": "Cunha",
-   "team": "MUN",
-   "position": "MID",
-   "price": 7.8,
-   "owned": 6.3,
-   "xp": [
-    2.05,
-    2.67,
-    2.83,
-    2.07,
-    2.75,
-    2.45
-   ],
-   "var": [
-    3.387,
-    5.47,
-    6.025,
-    3.493,
-    5.994,
-    5.162
-   ],
-   "projected": 14.82,
-   "per_million": 1.9,
-   "minutes": 51.41,
-   "fixture_score": 3.9,
-   "availability": 0.75,
-   "confidence": "high",
-   "moved_club": false,
-   "note": "Unspecified injury - 75% chance of playing"
-  },
-  {
    "id": 64,
    "name": "Smith",
    "team": "BOU",
@@ -4435,12 +4403,44 @@
    "note": ""
   },
   {
+   "id": 428,
+   "name": "Cunha",
+   "team": "MUN",
+   "position": "MID",
+   "price": 7.8,
+   "owned": 6.3,
+   "xp": [
+    2.05,
+    2.67,
+    2.82,
+    2.07,
+    2.75,
+    2.45
+   ],
+   "var": [
+    3.387,
+    5.47,
+    6.024,
+    3.493,
+    5.994,
+    5.162
+   ],
+   "projected": 14.81,
+   "per_million": 1.899,
+   "minutes": 51.41,
+   "fixture_score": 3.9,
+   "availability": 0.75,
+   "confidence": "high",
+   "moved_club": false,
+   "note": "Unspecified injury - 75% chance of playing"
+  },
+  {
    "id": 87,
    "name": "Ajer",
    "team": "BRE",
    "position": "DEF",
    "price": 4.7,
-   "owned": 6.1,
+   "owned": 6.0,
    "xp": [
     2.62,
     2.6,
@@ -4708,7 +4708,7 @@
    "var": [
     0.868,
     1.534,
-    1.702,
+    1.701,
     0.893,
     1.646,
     1.344
@@ -4755,36 +4755,36 @@
    "note": ""
   },
   {
-   "id": 202,
-   "name": "Richards",
-   "team": "CRY",
-   "position": "DEF",
-   "price": 4.8,
-   "owned": 0.5,
+   "id": 377,
+   "name": "Munoz",
+   "team": "LIV",
+   "position": "MID",
+   "price": 6.4,
+   "owned": 0.6,
    "xp": [
-    2.92,
-    2.31,
-    2.59,
-    1.85,
-    2.28,
-    2.25
+    2.18,
+    2.04,
+    2.15,
+    2.79,
+    2.26,
+    2.83
    ],
    "var": [
-    2.333,
-    1.334,
-    1.879,
-    0.83,
-    1.57,
-    1.242
+    3.568,
+    3.044,
+    3.944,
+    6.25,
+    3.838,
+    6.575
    ],
-   "projected": 14.2,
-   "per_million": 2.958,
-   "minutes": 80.38,
-   "fixture_score": 4.47,
+   "projected": 14.25,
+   "per_million": 2.227,
+   "minutes": 52.51,
+   "fixture_score": 2.13,
    "availability": 1.0,
-   "confidence": "high",
-   "moved_club": false,
-   "note": ""
+   "confidence": "medium",
+   "moved_club": true,
+   "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
    "id": 47,
@@ -4813,6 +4813,38 @@
    "per_million": 2.838,
    "minutes": 69.25,
    "fixture_score": 2.98,
+   "availability": 1.0,
+   "confidence": "high",
+   "moved_club": false,
+   "note": ""
+  },
+  {
+   "id": 202,
+   "name": "Richards",
+   "team": "CRY",
+   "position": "DEF",
+   "price": 4.8,
+   "owned": 0.5,
+   "xp": [
+    2.91,
+    2.31,
+    2.59,
+    1.85,
+    2.28,
+    2.25
+   ],
+   "var": [
+    2.332,
+    1.334,
+    1.879,
+    0.83,
+    1.57,
+    1.242
+   ],
+   "projected": 14.19,
+   "per_million": 2.956,
+   "minutes": 80.38,
+   "fixture_score": 4.47,
    "availability": 1.0,
    "confidence": "high",
    "moved_club": false,
@@ -4856,25 +4888,25 @@
    "team": "CRY",
    "position": "FWD",
    "price": 6.4,
-   "owned": 3.0,
+   "owned": 3.1,
    "xp": [
     2.46,
     2.02,
     2.61,
     2.04,
     3.02,
-    2.0
+    2.01
    ],
    "var": [
-    6.773,
+    6.772,
     5.387,
     7.652,
     5.398,
     9.374,
-    5.299
+    5.3
    ],
-   "projected": 14.15,
-   "per_million": 2.211,
+   "projected": 14.16,
+   "per_million": 2.212,
    "minutes": 40.68,
    "fixture_score": 4.47,
    "availability": 1.0,
@@ -4883,44 +4915,12 @@
    "note": ""
   },
   {
-   "id": 377,
-   "name": "Munoz",
-   "team": "LIV",
-   "position": "MID",
-   "price": 6.4,
-   "owned": 0.6,
-   "xp": [
-    2.16,
-    2.02,
-    2.14,
-    2.77,
-    2.25,
-    2.81
-   ],
-   "var": [
-    3.565,
-    3.044,
-    3.939,
-    6.23,
-    3.833,
-    6.553
-   ],
-   "projected": 14.15,
-   "per_million": 2.211,
-   "minutes": 52.19,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "medium",
-   "moved_club": true,
-   "note": "new club \u2014 prior stats earned elsewhere"
-  },
-  {
    "id": 112,
    "name": "Van Hecke",
    "team": "TOT",
    "position": "DEF",
    "price": 5.3,
-   "owned": 23.7,
+   "owned": 23.3,
    "xp": [
     2.13,
     2.53,
@@ -4930,7 +4930,7 @@
     2.65
    ],
    "var": [
-    4.656,
+    4.657,
     5.977,
     4.871,
     4.343,
@@ -4962,12 +4962,12 @@
     2.08
    ],
    "var": [
-    4.368,
+    4.367,
     3.412,
     4.828,
     3.406,
     5.842,
-    3.36
+    3.361
    ],
    "projected": 13.82,
    "per_million": 2.513,
@@ -5061,7 +5061,7 @@
     2.017,
     3.046,
     2.042,
-    1.637,
+    1.638,
     2.992,
     2.501
    ],
@@ -5080,26 +5080,26 @@
    "team": "SUN",
    "position": "DEF",
    "price": 3.9,
-   "owned": 2.7,
+   "owned": 2.8,
    "xp": [
-    2.71,
-    2.23,
-    2.18,
-    2.4,
-    2.14,
-    1.71
+    2.73,
+    2.24,
+    2.19,
+    2.42,
+    2.15,
+    1.72
    ],
    "var": [
-    5.992,
-    3.844,
-    4.26,
-    4.197,
-    3.687,
-    3.217
+    6.02,
+    3.856,
+    4.277,
+    4.211,
+    3.698,
+    3.228
    ],
-   "projected": 13.37,
-   "per_million": 3.428,
-   "minutes": 57.29,
+   "projected": 13.45,
+   "per_million": 3.449,
+   "minutes": 57.7,
    "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "medium",
@@ -5314,7 +5314,7 @@
     1.94
    ],
    "var": [
-    2.871,
+    2.87,
     2.256,
     3.237,
     2.265,
@@ -5351,7 +5351,7 @@
     2.383,
     2.144,
     2.518,
-    2.174
+    2.173
    ],
    "projected": 12.41,
    "per_million": 2.533,
@@ -5442,7 +5442,7 @@
     2.08
    ],
    "var": [
-    1.32,
+    1.321,
     1.806,
     1.374,
     1.411,
@@ -5607,7 +5607,7 @@
     2.656,
     2.713,
     2.617,
-    3.265
+    3.264
    ],
    "projected": 11.89,
    "per_million": 2.642,
@@ -5635,9 +5635,9 @@
    ],
    "var": [
     3.759,
-    3.921,
+    3.922,
     3.489,
-    4.208,
+    4.207,
     3.849,
     3.374
    ],
@@ -5732,7 +5732,7 @@
    "var": [
     3.007,
     4.691,
-    5.149,
+    5.148,
     3.1,
     5.139,
     4.485
@@ -5745,6 +5745,38 @@
    "confidence": "medium",
    "moved_club": false,
    "note": ""
+  },
+  {
+   "id": 553,
+   "name": "Isidor",
+   "team": "SUN",
+   "position": "FWD",
+   "price": 5.3,
+   "owned": 0.7,
+   "xp": [
+    2.36,
+    1.81,
+    2.02,
+    1.8,
+    1.76,
+    1.91
+   ],
+   "var": [
+    5.237,
+    3.061,
+    3.948,
+    3.051,
+    3.004,
+    3.585
+   ],
+   "projected": 11.66,
+   "per_million": 2.2,
+   "minutes": 37.74,
+   "fixture_score": 3.32,
+   "availability": 0.75,
+   "confidence": "medium",
+   "moved_club": false,
+   "note": "Hamstring injury - 75% chance of playing; rotation risk"
   },
   {
    "id": 260,
@@ -5826,7 +5858,7 @@
     1.89
    ],
    "var": [
-    2.262,
+    2.263,
     3.285,
     2.388,
     2.597,
@@ -5841,38 +5873,6 @@
    "confidence": "high",
    "moved_club": false,
    "note": ""
-  },
-  {
-   "id": 553,
-   "name": "Isidor",
-   "team": "SUN",
-   "position": "FWD",
-   "price": 5.3,
-   "owned": 0.7,
-   "xp": [
-    2.35,
-    1.8,
-    2.01,
-    1.79,
-    1.76,
-    1.9
-   ],
-   "var": [
-    5.206,
-    3.045,
-    3.925,
-    3.035,
-    2.988,
-    3.565
-   ],
-   "projected": 11.61,
-   "per_million": 2.191,
-   "minutes": 37.47,
-   "fixture_score": 3.32,
-   "availability": 0.75,
-   "confidence": "medium",
-   "moved_club": false,
-   "note": "Hamstring injury - 75% chance of playing; rotation risk"
   },
   {
    "id": 185,
@@ -5959,7 +5959,7 @@
     2.363,
     2.44,
     2.314,
-    2.977
+    2.976
    ],
    "projected": 11.29,
    "per_million": 2.304,
@@ -6003,6 +6003,38 @@
    "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
+   "id": 545,
+   "name": "Sadiki",
+   "team": "SUN",
+   "position": "MID",
+   "price": 4.8,
+   "owned": 0.2,
+   "xp": [
+    2.03,
+    1.85,
+    1.85,
+    1.89,
+    1.81,
+    1.74
+   ],
+   "var": [
+    2.181,
+    1.599,
+    1.789,
+    1.617,
+    1.556,
+    1.627
+   ],
+   "projected": 11.17,
+   "per_million": 2.327,
+   "minutes": 70.17,
+   "fixture_score": 3.32,
+   "availability": 0.75,
+   "confidence": "high",
+   "moved_club": false,
+   "note": "Calf injury - 75% chance of playing"
+  },
+  {
    "id": 232,
    "name": "O'Brien",
    "team": "EVE",
@@ -6033,38 +6065,6 @@
    "confidence": "medium",
    "moved_club": false,
    "note": ""
-  },
-  {
-   "id": 545,
-   "name": "Sadiki",
-   "team": "SUN",
-   "position": "MID",
-   "price": 4.8,
-   "owned": 0.2,
-   "xp": [
-    2.02,
-    1.84,
-    1.84,
-    1.88,
-    1.8,
-    1.73
-   ],
-   "var": [
-    2.171,
-    1.594,
-    1.782,
-    1.611,
-    1.55,
-    1.621
-   ],
-   "projected": 11.11,
-   "per_million": 2.315,
-   "minutes": 69.67,
-   "fixture_score": 3.32,
-   "availability": 0.75,
-   "confidence": "high",
-   "moved_club": false,
-   "note": "Calf injury - 75% chance of playing"
   },
   {
    "id": 78,
@@ -6259,6 +6259,38 @@
    "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
+   "id": 369,
+   "name": "Ngumoha",
+   "team": "LIV",
+   "position": "MID",
+   "price": 5.7,
+   "owned": 0.8,
+   "xp": [
+    1.59,
+    1.48,
+    1.61,
+    2.14,
+    1.68,
+    2.19
+   ],
+   "var": [
+    3.437,
+    3.033,
+    3.74,
+    5.533,
+    3.654,
+    5.788
+   ],
+   "projected": 10.69,
+   "per_million": 1.875,
+   "minutes": 27.8,
+   "fixture_score": 2.13,
+   "availability": 1.0,
+   "confidence": "medium",
+   "moved_club": false,
+   "note": "rotation risk"
+  },
+  {
    "id": 54,
    "name": "Gomes",
    "team": "AVL",
@@ -6289,38 +6321,6 @@
    "confidence": "medium",
    "moved_club": true,
    "note": "new club \u2014 prior stats earned elsewhere"
-  },
-  {
-   "id": 369,
-   "name": "Ngumoha",
-   "team": "LIV",
-   "position": "MID",
-   "price": 5.7,
-   "owned": 0.8,
-   "xp": [
-    1.58,
-    1.47,
-    1.6,
-    2.13,
-    1.67,
-    2.18
-   ],
-   "var": [
-    3.421,
-    3.02,
-    3.724,
-    5.506,
-    3.638,
-    5.758
-   ],
-   "projected": 10.63,
-   "per_million": 1.865,
-   "minutes": 27.63,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "medium",
-   "moved_club": false,
-   "note": "rotation risk"
   },
   {
    "id": 97,
@@ -6515,6 +6515,38 @@
    "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
+   "id": 356,
+   "name": "Virgil",
+   "team": "LIV",
+   "position": "DEF",
+   "price": 6.5,
+   "owned": 13.8,
+   "xp": [
+    1.8,
+    1.53,
+    1.33,
+    2.02,
+    1.71,
+    1.94
+   ],
+   "var": [
+    4.594,
+    3.907,
+    3.691,
+    5.649,
+    4.447,
+    5.576
+   ],
+   "projected": 10.33,
+   "per_million": 1.589,
+   "minutes": 40.82,
+   "fixture_score": 2.13,
+   "availability": 0.5,
+   "confidence": "high",
+   "moved_club": false,
+   "note": "Knee injury - 50% chance of playing"
+  },
+  {
    "id": 571,
    "name": "Florentino",
    "team": "IPS",
@@ -6547,36 +6579,36 @@
    "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
-   "id": 356,
-   "name": "Virgil",
-   "team": "LIV",
-   "position": "DEF",
-   "price": 6.5,
-   "owned": 13.9,
+   "id": 613,
+   "name": "Ahoka",
+   "team": "SUN",
+   "position": "MID",
+   "price": 4.4,
+   "owned": 0.3,
    "xp": [
-    1.79,
-    1.53,
-    1.32,
-    2.01,
+    1.87,
+    1.69,
+    1.72,
     1.71,
-    1.93
+    1.66,
+    1.64
    ],
    "var": [
-    4.574,
-    3.89,
-    3.676,
-    5.625,
-    4.429,
-    5.551
+    1.591,
+    0.878,
+    1.138,
+    0.89,
+    0.844,
+    0.982
    ],
    "projected": 10.29,
-   "per_million": 1.583,
-   "minutes": 40.57,
-   "fixture_score": 2.13,
-   "availability": 0.5,
-   "confidence": "high",
-   "moved_club": false,
-   "note": "Knee injury - 50% chance of playing"
+   "per_million": 2.339,
+   "minutes": 48.17,
+   "fixture_score": 3.32,
+   "availability": 1.0,
+   "confidence": "medium",
+   "moved_club": true,
+   "note": "new club \u2014 prior stats earned elsewhere; rotation risk"
   },
   {
    "id": 642,
@@ -6595,7 +6627,7 @@
    ],
    "var": [
     2.037,
-    2.168,
+    2.169,
     2.024,
     2.315,
     2.157,
@@ -6609,38 +6641,6 @@
    "confidence": "medium",
    "moved_club": true,
    "note": "new club \u2014 prior stats earned elsewhere"
-  },
-  {
-   "id": 613,
-   "name": "Ahoka",
-   "team": "SUN",
-   "position": "MID",
-   "price": 4.4,
-   "owned": 0.3,
-   "xp": [
-    1.86,
-    1.69,
-    1.72,
-    1.7,
-    1.65,
-    1.64
-   ],
-   "var": [
-    1.58,
-    0.872,
-    1.132,
-    0.885,
-    0.838,
-    0.976
-   ],
-   "projected": 10.26,
-   "per_million": 2.332,
-   "minutes": 47.83,
-   "fixture_score": 3.32,
-   "availability": 1.0,
-   "confidence": "medium",
-   "moved_club": true,
-   "note": "new club \u2014 prior stats earned elsewhere; rotation risk"
   },
   {
    "id": 159,
@@ -6663,7 +6663,7 @@
     2.231,
     2.101,
     2.3,
-    2.145
+    2.144
    ],
    "projected": 10.23,
    "per_million": 1.93,
@@ -6823,7 +6823,7 @@
     4.438,
     4.07,
     4.644,
-    4.092
+    4.091
    ],
    "projected": 10.11,
    "per_million": 1.605,
@@ -6833,6 +6833,38 @@
    "confidence": "medium",
    "moved_club": false,
    "note": "rotation risk"
+  },
+  {
+   "id": 541,
+   "name": "Meunier",
+   "team": "SUN",
+   "position": "DEF",
+   "price": 4.4,
+   "owned": 0.2,
+   "xp": [
+    2.14,
+    1.71,
+    1.6,
+    1.93,
+    1.62,
+    1.07
+   ],
+   "var": [
+    5.646,
+    4.171,
+    4.257,
+    4.562,
+    4.019,
+    3.212
+   ],
+   "projected": 10.07,
+   "per_million": 2.289,
+   "minutes": 61.21,
+   "fixture_score": 3.32,
+   "availability": 1.0,
+   "confidence": "medium",
+   "moved_club": true,
+   "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
    "id": 313,
@@ -6865,38 +6897,6 @@
    "confidence": "medium",
    "moved_club": false,
    "note": "rotation risk"
-  },
-  {
-   "id": 541,
-   "name": "Meunier",
-   "team": "SUN",
-   "position": "DEF",
-   "price": 4.4,
-   "owned": 0.2,
-   "xp": [
-    2.13,
-    1.7,
-    1.58,
-    1.91,
-    1.61,
-    1.06
-   ],
-   "var": [
-    5.626,
-    4.16,
-    4.245,
-    4.55,
-    4.009,
-    3.206
-   ],
-   "projected": 9.99,
-   "per_million": 2.27,
-   "minutes": 60.77,
-   "fixture_score": 3.32,
-   "availability": 1.0,
-   "confidence": "medium",
-   "moved_club": true,
-   "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
    "id": 75,
@@ -7075,7 +7075,7 @@
    ],
    "var": [
     1.822,
-    2.188,
+    2.187,
     1.915,
     1.554,
     2.155,
@@ -7237,7 +7237,7 @@
     1.487,
     2.038,
     1.534,
-    1.361,
+    1.362,
     2.444,
     2.681
    ],
@@ -7364,7 +7364,7 @@
    "var": [
     3.056,
     4.726,
-    5.178,
+    5.177,
     3.147,
     5.17,
     4.519
@@ -7399,7 +7399,7 @@
     3.461,
     3.52,
     3.422,
-    4.056
+    4.055
    ],
    "projected": 9.12,
    "per_million": 1.824,
@@ -7495,7 +7495,7 @@
     3.407,
     3.131,
     3.569,
-    3.12
+    3.119
    ],
    "projected": 9.04,
    "per_million": 1.586,
@@ -7578,24 +7578,24 @@
    "price": 5.0,
    "owned": 0.1,
    "xp": [
-    1.79,
-    1.52,
-    1.39,
-    1.71,
-    1.46,
-    0.95
+    1.81,
+    1.54,
+    1.4,
+    1.73,
+    1.47,
+    0.96
    ],
    "var": [
-    4.188,
-    3.355,
-    3.219,
-    3.722,
+    4.2,
+    3.361,
     3.226,
-    2.368
+    3.731,
+    3.233,
+    2.37
    ],
-   "projected": 8.82,
-   "per_million": 1.764,
-   "minutes": 53.86,
+   "projected": 8.91,
+   "per_million": 1.782,
+   "minutes": 54.25,
    "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "medium",
@@ -7699,6 +7699,38 @@
    "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
+   "id": 551,
+   "name": "N.Angulo",
+   "team": "SUN",
+   "position": "MID",
+   "price": 4.9,
+   "owned": 0.1,
+   "xp": [
+    1.64,
+    1.41,
+    1.45,
+    1.43,
+    1.37,
+    1.34
+   ],
+   "var": [
+    2.997,
+    2.075,
+    2.414,
+    2.091,
+    2.034,
+    2.212
+   ],
+   "projected": 8.64,
+   "per_million": 1.763,
+   "minutes": 50.79,
+   "fixture_score": 3.32,
+   "availability": 1.0,
+   "confidence": "medium",
+   "moved_club": false,
+   "note": ""
+  },
+  {
    "id": 562,
    "name": "Maeda",
    "team": "IPS",
@@ -7731,38 +7763,6 @@
    "note": "new club \u2014 prior stats earned elsewhere"
   },
   {
-   "id": 551,
-   "name": "N.Angulo",
-   "team": "SUN",
-   "position": "MID",
-   "price": 4.9,
-   "owned": 0.1,
-   "xp": [
-    1.63,
-    1.4,
-    1.44,
-    1.42,
-    1.36,
-    1.34
-   ],
-   "var": [
-    2.987,
-    2.072,
-    2.409,
-    2.088,
-    2.031,
-    2.208
-   ],
-   "projected": 8.59,
-   "per_million": 1.753,
-   "minutes": 50.42,
-   "fixture_score": 3.32,
-   "availability": 1.0,
-   "confidence": "medium",
-   "moved_club": false,
-   "note": ""
-  },
-  {
    "id": 644,
    "name": "Timber",
    "team": "CRY",
@@ -7778,12 +7778,12 @@
     1.36
    ],
    "var": [
-    1.933,
+    1.932,
     1.659,
     1.965,
     1.661,
     2.145,
-    1.654
+    1.655
    ],
    "projected": 8.53,
    "per_million": 1.741,
@@ -7805,7 +7805,7 @@
     1.36,
     1.46,
     1.36,
-    1.3,
+    1.31,
     1.53,
     1.49
    ],
@@ -7813,12 +7813,12 @@
     1.98,
     2.444,
     1.993,
-    1.803,
+    1.804,
     2.469,
     2.261
    ],
-   "projected": 8.5,
-   "per_million": 1.635,
+   "projected": 8.51,
+   "per_million": 1.637,
    "minutes": 38.93,
    "fixture_score": 4.31,
    "availability": 1.0,
@@ -7847,7 +7847,7 @@
     1.026,
     0.383,
     0.709,
-    0.682
+    0.683
    ],
    "projected": 8.47,
    "per_million": 1.802,
@@ -8068,7 +8068,7 @@
    "var": [
     2.431,
     3.613,
-    3.934,
+    3.933,
     2.495,
     3.931,
     3.473
@@ -8100,7 +8100,7 @@
    "var": [
     3.563,
     2.884,
-    3.107,
+    3.108,
     3.111,
     3.177,
     4.581
@@ -8154,7 +8154,7 @@
    "price": 5.6,
    "owned": 0.2,
    "xp": [
-    1.26,
+    1.27,
     1.42,
     1.28,
     1.26,
@@ -8162,15 +8162,15 @@
     1.34
    ],
    "var": [
-    2.131,
+    2.132,
     2.699,
     2.2,
     2.277,
     2.412,
     2.238
    ],
-   "projected": 7.94,
-   "per_million": 1.418,
+   "projected": 7.95,
+   "per_million": 1.42,
    "minutes": 36.02,
    "fixture_score": 3.29,
    "availability": 1.0,
@@ -8519,7 +8519,7 @@
     2.31,
     1.853,
     2.625,
-    1.846
+    1.847
    ],
    "projected": 7.44,
    "per_million": 1.431,
@@ -8610,7 +8610,7 @@
     1.09
    ],
    "var": [
-    3.33,
+    3.329,
     2.379,
     3.135,
     2.015,
@@ -8664,7 +8664,7 @@
    "team": "NEW",
    "position": "FWD",
    "price": 5.8,
-   "owned": 0.1,
+   "owned": 0.2,
    "xp": [
     1.1,
     1.18,
@@ -8792,7 +8792,7 @@
    "team": "TOT",
    "position": "MID",
    "price": 6.2,
-   "owned": 1.5,
+   "owned": 1.4,
    "xp": [
     1.14,
     1.34,
@@ -8802,7 +8802,7 @@
     1.23
    ],
    "var": [
-    2.518,
+    2.519,
     3.295,
     2.603,
     2.714,
@@ -8883,6 +8883,38 @@
    "note": "rotation risk"
   },
   {
+   "id": 549,
+   "name": "Talbi",
+   "team": "SUN",
+   "position": "MID",
+   "price": 5.2,
+   "owned": 0.1,
+   "xp": [
+    1.36,
+    1.15,
+    1.2,
+    1.17,
+    1.13,
+    1.13
+   ],
+   "var": [
+    2.812,
+    1.948,
+    2.283,
+    1.963,
+    1.927,
+    2.113
+   ],
+   "projected": 7.14,
+   "per_million": 1.373,
+   "minutes": 34.03,
+   "fixture_score": 3.32,
+   "availability": 0.75,
+   "confidence": "medium",
+   "moved_club": false,
+   "note": "Hamstring injury - 75% chance of playing; rotation risk"
+  },
+  {
    "id": 209,
    "name": "Johnson",
    "team": "EVE",
@@ -8915,38 +8947,6 @@
    "note": "new club \u2014 prior stats earned elsewhere; rotation risk"
   },
   {
-   "id": 549,
-   "name": "Talbi",
-   "team": "SUN",
-   "position": "MID",
-   "price": 5.2,
-   "owned": 0.1,
-   "xp": [
-    1.35,
-    1.14,
-    1.2,
-    1.16,
-    1.12,
-    1.12
-   ],
-   "var": [
-    2.799,
-    1.942,
-    2.274,
-    1.956,
-    1.92,
-    2.105
-   ],
-   "projected": 7.09,
-   "per_million": 1.363,
-   "minutes": 33.79,
-   "fixture_score": 3.32,
-   "availability": 0.75,
-   "confidence": "medium",
-   "moved_club": false,
-   "note": "Hamstring injury - 75% chance of playing; rotation risk"
-  },
-  {
    "id": 548,
    "name": "Rigg",
    "team": "SUN",
@@ -8954,24 +8954,24 @@
    "price": 4.7,
    "owned": 0.0,
    "xp": [
-    1.3,
-    1.15,
-    1.17,
-    1.17,
-    1.13,
-    1.1
+    1.31,
+    1.16,
+    1.18,
+    1.18,
+    1.14,
+    1.11
    ],
    "var": [
-    2.265,
-    1.704,
-    1.904,
-    1.72,
-    1.679,
-    1.773
+    2.274,
+    1.71,
+    1.912,
+    1.726,
+    1.684,
+    1.779
    ],
-   "projected": 7.02,
-   "per_million": 1.494,
-   "minutes": 40.22,
+   "projected": 7.08,
+   "per_million": 1.506,
+   "minutes": 40.51,
    "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "medium",
@@ -9027,7 +9027,7 @@
    ],
    "var": [
     2.715,
-    3.403,
+    3.402,
     2.349,
     2.521,
     2.693,
@@ -9063,7 +9063,7 @@
     2.69,
     2.084,
     3.124,
-    2.068
+    2.069
    ],
    "projected": 6.92,
    "per_million": 1.442,
@@ -9093,7 +9093,7 @@
     1.037,
     1.115,
     1.098,
-    1.188,
+    1.187,
     1.135,
     1.037
    ],
@@ -9154,7 +9154,7 @@
     1.15
    ],
    "var": [
-    2.297,
+    2.298,
     2.975,
     2.382,
     2.486,
@@ -9240,14 +9240,14 @@
    "team": "CHE",
    "position": "FWD",
    "price": 4.9,
-   "owned": 1.1,
+   "owned": 1.0,
    "xp": [
     1.06,
     1.15,
     1.15,
     1.06,
     1.2,
-    1.08
+    1.07
    ],
    "var": [
     3.394,
@@ -9255,10 +9255,10 @@
     3.606,
     3.257,
     3.805,
-    3.253
+    3.252
    ],
-   "projected": 6.7,
-   "per_million": 1.367,
+   "projected": 6.69,
+   "per_million": 1.365,
    "minutes": 11.03,
    "fixture_score": 1.99,
    "availability": 0.5,
@@ -9343,19 +9343,19 @@
     0.83,
     1.31,
     1.05,
-    1.27
+    1.28
    ],
    "var": [
-    3.177,
-    2.702,
-    2.558,
-    3.874,
-    3.066,
-    3.811
+    3.193,
+    2.715,
+    2.571,
+    3.893,
+    3.081,
+    3.831
    ],
-   "projected": 6.47,
-   "per_million": 1.269,
-   "minutes": 23.66,
+   "projected": 6.48,
+   "per_million": 1.271,
+   "minutes": 23.8,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "medium",
@@ -9380,7 +9380,7 @@
    "var": [
     1.947,
     2.689,
-    2.889,
+    2.888,
     1.987,
     2.892,
     2.606
@@ -9541,7 +9541,7 @@
     1.72,
     2.09,
     1.731,
-    1.583,
+    1.584,
     2.101,
     1.942
    ],
@@ -9651,6 +9651,38 @@
    "note": "rotation risk"
   },
   {
+   "id": 375,
+   "name": "Nyoni",
+   "team": "LIV",
+   "position": "MID",
+   "price": 4.8,
+   "owned": 0.1,
+   "xp": [
+    0.96,
+    0.93,
+    0.93,
+    1.07,
+    0.97,
+    1.07
+   ],
+   "var": [
+    1.473,
+    1.384,
+    1.504,
+    1.887,
+    1.516,
+    1.93
+   ],
+   "projected": 5.93,
+   "per_million": 1.235,
+   "minutes": 25.02,
+   "fixture_score": 2.13,
+   "availability": 1.0,
+   "confidence": "medium",
+   "moved_club": false,
+   "note": "rotation risk"
+  },
+  {
    "id": 456,
    "name": "J.Ramsey",
    "team": "NEW",
@@ -9677,38 +9709,6 @@
    "per_million": 1.233,
    "minutes": 34.2,
    "fixture_score": 3.31,
-   "availability": 1.0,
-   "confidence": "medium",
-   "moved_club": false,
-   "note": "rotation risk"
-  },
-  {
-   "id": 375,
-   "name": "Nyoni",
-   "team": "LIV",
-   "position": "MID",
-   "price": 4.8,
-   "owned": 0.1,
-   "xp": [
-    0.95,
-    0.92,
-    0.93,
-    1.06,
-    0.97,
-    1.07
-   ],
-   "var": [
-    1.474,
-    1.385,
-    1.505,
-    1.886,
-    1.517,
-    1.928
-   ],
-   "projected": 5.9,
-   "per_million": 1.229,
-   "minutes": 24.87,
-   "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "medium",
    "moved_club": false,
@@ -10055,7 +10055,7 @@
     2.545,
     2.57,
     2.528,
-    2.923
+    2.922
    ],
    "projected": 5.55,
    "per_million": 1.067,
@@ -10085,7 +10085,7 @@
     1.745,
     2.311,
     2.51,
-    2.502,
+    2.501,
     2.328,
     2.066
    ],
@@ -10138,20 +10138,20 @@
    "price": 5.4,
    "owned": 0.0,
    "xp": [
-    1.03,
+    1.02,
     0.81,
     0.94,
     0.84,
     0.97,
-    0.82
+    0.83
    ],
    "var": [
-    2.008,
+    2.006,
     1.663,
     2.026,
     1.69,
     2.243,
-    1.663
+    1.664
    ],
    "projected": 5.41,
    "per_million": 1.002,
@@ -10202,24 +10202,24 @@
    "price": 5.3,
    "owned": 0.0,
    "xp": [
-    0.96,
+    0.97,
     0.87,
     0.9,
-    0.87,
+    0.88,
     0.86,
-    0.87
+    0.88
    ],
    "var": [
-    1.862,
-    1.414,
-    1.59,
-    1.415,
-    1.399,
-    1.509
+    1.863,
+    1.411,
+    1.589,
+    1.413,
+    1.397,
+    1.507
    ],
-   "projected": 5.33,
-   "per_million": 1.006,
-   "minutes": 16.62,
+   "projected": 5.36,
+   "per_million": 1.011,
+   "minutes": 16.74,
    "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "low",
@@ -10339,7 +10339,7 @@
    ],
    "var": [
     1.747,
-    2.081,
+    2.08,
     1.866,
     1.505,
     2.081,
@@ -10394,24 +10394,24 @@
    "price": 4.9,
    "owned": 0.0,
    "xp": [
-    0.73,
-    0.68,
     0.74,
-    0.96,
-    0.76,
-    0.98
+    0.69,
+    0.75,
+    0.97,
+    0.77,
+    0.99
    ],
    "var": [
-    2.048,
-    1.833,
-    2.21,
-    3.138,
-    2.151,
-    3.273
+    2.058,
+    1.843,
+    2.221,
+    3.156,
+    2.162,
+    3.291
    ],
-   "projected": 4.85,
-   "per_million": 0.99,
-   "minutes": 13.38,
+   "projected": 4.91,
+   "per_million": 1.002,
+   "minutes": 13.46,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -10813,21 +10813,21 @@
     0.7,
     0.6,
     0.51,
-    0.76,
-    0.66,
+    0.77,
+    0.67,
     0.73
    ],
    "var": [
-    1.99,
-    1.69,
-    1.495,
-    2.231,
-    1.88,
-    2.149
+    2.0,
+    1.7,
+    1.503,
+    2.243,
+    1.89,
+    2.161
    ],
-   "projected": 3.96,
-   "per_million": 0.825,
-   "minutes": 15.78,
+   "projected": 3.98,
+   "per_million": 0.829,
+   "minutes": 15.87,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -10867,6 +10867,38 @@
    "note": "rotation risk"
   },
   {
+   "id": 543,
+   "name": "Diarra",
+   "team": "SUN",
+   "position": "MID",
+   "price": 5.3,
+   "owned": 0.0,
+   "xp": [
+    0.75,
+    0.62,
+    0.66,
+    0.63,
+    0.6,
+    0.61
+   ],
+   "var": [
+    1.813,
+    1.355,
+    1.527,
+    1.361,
+    1.335,
+    1.434
+   ],
+   "projected": 3.87,
+   "per_million": 0.73,
+   "minutes": 16.99,
+   "fixture_score": 3.32,
+   "availability": 1.0,
+   "confidence": "low",
+   "moved_club": false,
+   "note": "rotation risk"
+  },
+  {
    "id": 461,
    "name": "Tour\u00e9",
    "team": "NEW",
@@ -10899,38 +10931,6 @@
    "note": "new club \u2014 prior stats earned elsewhere; rotation risk"
   },
   {
-   "id": 543,
-   "name": "Diarra",
-   "team": "SUN",
-   "position": "MID",
-   "price": 5.3,
-   "owned": 0.0,
-   "xp": [
-    0.75,
-    0.62,
-    0.65,
-    0.62,
-    0.6,
-    0.61
-   ],
-   "var": [
-    1.802,
-    1.348,
-    1.519,
-    1.354,
-    1.328,
-    1.426
-   ],
-   "projected": 3.85,
-   "per_million": 0.726,
-   "minutes": 16.87,
-   "fixture_score": 3.32,
-   "availability": 1.0,
-   "confidence": "low",
-   "moved_club": false,
-   "note": "rotation risk"
-  },
-  {
    "id": 535,
    "name": "Alderete",
    "team": "SUN",
@@ -10942,20 +10942,20 @@
     0.65,
     0.57,
     0.74,
-    0.61,
+    0.62,
     0.36
    ],
    "var": [
-    2.397,
-    2.115,
-    1.952,
-    2.337,
-    2.042,
-    1.523
+    2.409,
+    2.124,
+    1.96,
+    2.348,
+    2.052,
+    1.529
    ],
-   "projected": 3.68,
-   "per_million": 0.767,
-   "minutes": 27.33,
+   "projected": 3.69,
+   "per_million": 0.769,
+   "minutes": 27.52,
    "fixture_score": 3.32,
    "availability": 0.75,
    "confidence": "medium",
@@ -11027,6 +11027,38 @@
    "note": "rotation risk"
   },
   {
+   "id": 378,
+   "name": "McConnell",
+   "team": "LIV",
+   "position": "MID",
+   "price": 4.3,
+   "owned": 0.2,
+   "xp": [
+    0.54,
+    0.55,
+    0.52,
+    0.56,
+    0.57,
+    0.56
+   ],
+   "var": [
+    0.387,
+    0.393,
+    0.369,
+    0.411,
+    0.42,
+    0.405
+   ],
+   "projected": 3.3,
+   "per_million": 0.767,
+   "minutes": 5.52,
+   "fixture_score": 2.13,
+   "availability": 1.0,
+   "confidence": "low",
+   "moved_club": false,
+   "note": "rotation risk"
+  },
+  {
    "id": 421,
    "name": "Heaven",
    "team": "MUN",
@@ -11055,38 +11087,6 @@
    "fixture_score": 3.9,
    "availability": 1.0,
    "confidence": "medium",
-   "moved_club": false,
-   "note": "rotation risk"
-  },
-  {
-   "id": 378,
-   "name": "McConnell",
-   "team": "LIV",
-   "position": "MID",
-   "price": 4.3,
-   "owned": 0.2,
-   "xp": [
-    0.53,
-    0.53,
-    0.51,
-    0.55,
-    0.56,
-    0.55
-   ],
-   "var": [
-    0.385,
-    0.391,
-    0.366,
-    0.409,
-    0.417,
-    0.403
-   ],
-   "projected": 3.23,
-   "per_million": 0.751,
-   "minutes": 5.48,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "low",
    "moved_club": false,
    "note": "rotation risk"
   },
@@ -11239,7 +11239,7 @@
     1.169,
     0.984,
     1.297,
-    0.981
+    0.982
    ],
    "projected": 2.94,
    "per_million": 0.555,
@@ -11293,21 +11293,21 @@
     0.51,
     0.42,
     0.35,
-    0.58,
+    0.59,
     0.48,
     0.56
    ],
    "var": [
-    1.851,
-    1.57,
-    1.465,
-    2.216,
-    1.777,
-    2.168
+    1.861,
+    1.579,
+    1.473,
+    2.23,
+    1.787,
+    2.181
    ],
-   "projected": 2.9,
-   "per_million": 0.592,
-   "minutes": 12.84,
+   "projected": 2.91,
+   "per_million": 0.594,
+   "minutes": 12.92,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -11472,7 +11472,7 @@
    "availability": 0.75,
    "confidence": "low",
    "moved_club": true,
-   "note": "new club \u2014 prior stats earned elsewhere; Unspecified injury - 75% chance of playing; rotation risk"
+   "note": "new club \u2014 prior stats earned elsewhere; Calf injury - 75% chance of playing; rotation risk"
   },
   {
    "id": 120,
@@ -11556,7 +11556,7 @@
    "var": [
     0.852,
     1.315,
-    1.44,
+    1.439,
     0.853,
     1.208,
     0.896
@@ -11676,22 +11676,22 @@
    "xp": [
     0.45,
     0.4,
-    0.33,
+    0.34,
     0.46,
     0.43,
     0.44
    ],
    "var": [
-    1.227,
-    1.049,
-    0.859,
-    1.247,
-    1.139,
-    1.17
+    1.234,
+    1.054,
+    0.863,
+    1.253,
+    1.145,
+    1.176
    ],
-   "projected": 2.51,
-   "per_million": 0.523,
-   "minutes": 10.44,
+   "projected": 2.52,
+   "per_million": 0.525,
+   "minutes": 10.51,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -11749,7 +11749,7 @@
     0.776,
     0.907,
     0.779,
-    0.721,
+    0.722,
     0.92,
     0.848
    ],
@@ -12007,7 +12007,7 @@
     0.733,
     0.691,
     0.747,
-    0.692
+    0.693
    ],
    "projected": 2.13,
    "per_million": 0.507,
@@ -12066,7 +12066,7 @@
     0.4
    ],
    "var": [
-    0.913,
+    0.914,
     1.114,
     0.939,
     0.848,
@@ -12147,6 +12147,38 @@
    "note": "new club \u2014 prior stats earned elsewhere; Unspecified injury - 75% chance of playing; rotation risk"
   },
   {
+   "id": 668,
+   "name": "Tutierov",
+   "team": "SUN",
+   "position": "MID",
+   "price": 4.6,
+   "owned": 0.0,
+   "xp": [
+    0.36,
+    0.34,
+    0.34,
+    0.35,
+    0.34,
+    0.32
+   ],
+   "var": [
+    0.644,
+    0.602,
+    0.608,
+    0.608,
+    0.596,
+    0.588
+   ],
+   "projected": 2.05,
+   "per_million": 0.446,
+   "minutes": 12.56,
+   "fixture_score": 3.32,
+   "availability": 1.0,
+   "confidence": "low",
+   "moved_club": false,
+   "note": "rotation risk"
+  },
+  {
    "id": 270,
    "name": "Reed",
    "team": "FUL",
@@ -12209,38 +12241,6 @@
    "confidence": "low",
    "moved_club": true,
    "note": "new club \u2014 prior stats earned elsewhere; rotation risk"
-  },
-  {
-   "id": 668,
-   "name": "Tutierov",
-   "team": "SUN",
-   "position": "MID",
-   "price": 4.6,
-   "owned": 0.0,
-   "xp": [
-    0.35,
-    0.34,
-    0.33,
-    0.35,
-    0.34,
-    0.32
-   ],
-   "var": [
-    0.639,
-    0.597,
-    0.604,
-    0.605,
-    0.593,
-    0.584
-   ],
-   "projected": 2.03,
-   "per_million": 0.441,
-   "minutes": 12.47,
-   "fixture_score": 3.32,
-   "availability": 1.0,
-   "confidence": "low",
-   "moved_club": false,
-   "note": "rotation risk"
   },
   {
    "id": 243,
@@ -12411,23 +12411,23 @@
    "owned": 0.1,
    "xp": [
     0.33,
-    0.3,
+    0.31,
     0.28,
     0.33,
     0.29,
     0.22
    ],
    "var": [
-    0.828,
-    0.755,
-    0.681,
-    0.834,
-    0.723,
-    0.536
+    0.833,
+    0.761,
+    0.686,
+    0.84,
+    0.728,
+    0.54
    ],
-   "projected": 1.75,
-   "per_million": 0.398,
-   "minutes": 8.18,
+   "projected": 1.76,
+   "per_million": 0.4,
+   "minutes": 8.24,
    "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "low",
@@ -12762,20 +12762,20 @@
    "price": 4.3,
    "owned": 0.1,
    "xp": [
-    0.32,
+    0.31,
     0.25,
     0.26,
     0.26,
     0.25,
-    0.25
+    0.26
    ],
    "var": [
-    0.439,
+    0.438,
     0.371,
     0.388,
     0.385,
     0.375,
-    0.378
+    0.379
    ],
    "projected": 1.59,
    "per_million": 0.37,
@@ -12829,21 +12829,21 @@
     0.28,
     0.25,
     0.21,
-    0.28,
+    0.29,
     0.27,
     0.27
    ],
    "var": [
-    0.785,
-    0.671,
-    0.55,
-    0.798,
-    0.729,
-    0.748
+    0.791,
+    0.675,
+    0.553,
+    0.803,
+    0.733,
+    0.753
    ],
-   "projected": 1.56,
-   "per_million": 0.4,
-   "minutes": 6.48,
+   "projected": 1.57,
+   "per_million": 0.403,
+   "minutes": 6.52,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -13091,7 +13091,7 @@
    ],
    "var": [
     0.359,
-    0.383,
+    0.384,
     0.395,
     0.419,
     0.41,
@@ -13122,16 +13122,16 @@
     0.27
    ],
    "var": [
+    0.493,
+    0.479,
     0.489,
-    0.476,
-    0.486,
-    0.599,
-    0.525,
-    0.604
+    0.603,
+    0.529,
+    0.609
    ],
    "projected": 1.47,
    "per_million": 0.277,
-   "minutes": 5.99,
+   "minutes": 6.02,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -13250,16 +13250,16 @@
     0.12
    ],
    "var": [
-    1.259,
-    1.099,
-    1.02,
-    1.218,
-    1.063,
-    0.8
+    1.268,
+    1.107,
+    1.026,
+    1.227,
+    1.07,
+    0.806
    ],
    "projected": 1.45,
    "per_million": 0.322,
-   "minutes": 12.47,
+   "minutes": 12.56,
    "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "low",
@@ -13276,22 +13276,22 @@
    "xp": [
     0.26,
     0.24,
-    0.23,
+    0.24,
     0.24,
     0.23,
     0.22
    ],
    "var": [
-    0.461,
-    0.417,
-    0.424,
+    0.464,
     0.419,
-    0.406,
-    0.405
+    0.427,
+    0.422,
+    0.409,
+    0.408
    ],
-   "projected": 1.42,
-   "per_million": 0.29,
-   "minutes": 7.02,
+   "projected": 1.43,
+   "per_million": 0.292,
+   "minutes": 7.07,
    "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "low",
@@ -13317,7 +13317,7 @@
     0.442,
     0.435,
     0.446,
-    0.441,
+    0.442,
     0.534,
     0.587
    ],
@@ -13371,23 +13371,23 @@
    "owned": 0.6,
    "xp": [
     0.24,
-    0.23,
+    0.24,
     0.23,
     0.23,
     0.22,
     0.22
    ],
    "var": [
+    0.386,
     0.382,
+    0.372,
     0.378,
-    0.369,
-    0.374,
-    0.362,
-    0.36
+    0.365,
+    0.363
    ],
-   "projected": 1.37,
-   "per_million": 0.311,
-   "minutes": 6.43,
+   "projected": 1.38,
+   "per_million": 0.314,
+   "minutes": 6.48,
    "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "low",
@@ -13828,7 +13828,7 @@
    "var": [
     0.321,
     0.354,
-    0.359,
+    0.358,
     0.32,
     0.345,
     0.323
@@ -13890,16 +13890,16 @@
     0.21
    ],
    "var": [
-    0.663,
-    0.564,
-    0.462,
-    0.672,
-    0.612,
-    0.63
+    0.667,
+    0.567,
+    0.465,
+    0.676,
+    0.615,
+    0.633
    ],
    "projected": 1.19,
    "per_million": 0.297,
-   "minutes": 5.48,
+   "minutes": 5.52,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -13922,16 +13922,16 @@
     0.21
    ],
    "var": [
-    0.663,
-    0.564,
-    0.462,
-    0.672,
-    0.612,
-    0.63
+    0.667,
+    0.567,
+    0.465,
+    0.676,
+    0.615,
+    0.633
    ],
    "projected": 1.19,
    "per_million": 0.305,
-   "minutes": 5.48,
+   "minutes": 5.52,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -13954,16 +13954,16 @@
     0.21
    ],
    "var": [
-    0.663,
-    0.564,
-    0.462,
-    0.672,
-    0.612,
-    0.63
+    0.667,
+    0.567,
+    0.465,
+    0.676,
+    0.615,
+    0.633
    ],
    "projected": 1.19,
    "per_million": 0.297,
-   "minutes": 5.48,
+   "minutes": 5.52,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -13986,16 +13986,16 @@
     0.21
    ],
    "var": [
-    0.663,
-    0.564,
-    0.462,
-    0.672,
-    0.612,
-    0.63
+    0.667,
+    0.567,
+    0.465,
+    0.676,
+    0.615,
+    0.633
    ],
    "projected": 1.19,
    "per_million": 0.297,
-   "minutes": 5.48,
+   "minutes": 5.52,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -14402,16 +14402,16 @@
     0.12
    ],
    "var": [
-    0.624,
-    0.568,
-    0.513,
-    0.632,
-    0.549,
-    0.402
+    0.628,
+    0.572,
+    0.516,
+    0.636,
+    0.552,
+    0.405
    ],
    "projected": 1.08,
    "per_million": 0.27,
-   "minutes": 6.43,
+   "minutes": 6.48,
    "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "low",
@@ -14515,38 +14515,6 @@
    "note": "rotation risk"
   },
   {
-   "id": 374,
-   "name": "Endo",
-   "team": "LIV",
-   "position": "MID",
-   "price": 4.8,
-   "owned": 0.1,
-   "xp": [
-    0.17,
-    0.17,
-    0.15,
-    0.18,
-    0.18,
-    0.18
-   ],
-   "var": [
-    0.351,
-    0.345,
-    0.339,
-    0.376,
-    0.361,
-    0.374
-   ],
-   "projected": 1.03,
-   "per_million": 0.215,
-   "minutes": 5.99,
-   "fixture_score": 2.13,
-   "availability": 1.0,
-   "confidence": "low",
-   "moved_club": false,
-   "note": "rotation risk"
-  },
-  {
    "id": 99,
    "name": "Milambo",
    "team": "BRE",
@@ -14637,6 +14605,38 @@
    "per_million": 0.218,
    "minutes": 5.42,
    "fixture_score": 2.34,
+   "availability": 1.0,
+   "confidence": "low",
+   "moved_club": true,
+   "note": "new club \u2014 prior stats earned elsewhere; rotation risk"
+  },
+  {
+   "id": 675,
+   "name": "Proctor",
+   "team": "SUN",
+   "position": "MID",
+   "price": 4.5,
+   "owned": 0.0,
+   "xp": [
+    0.17,
+    0.17,
+    0.16,
+    0.17,
+    0.16,
+    0.15
+   ],
+   "var": [
+    0.312,
+    0.309,
+    0.305,
+    0.313,
+    0.308,
+    0.298
+   ],
+   "projected": 0.98,
+   "per_million": 0.218,
+   "minutes": 6.48,
+   "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "low",
    "moved_club": true,
@@ -14829,70 +14829,6 @@
    "per_million": 0.216,
    "minutes": 6.18,
    "fixture_score": 3.07,
-   "availability": 1.0,
-   "confidence": "low",
-   "moved_club": true,
-   "note": "new club \u2014 prior stats earned elsewhere; rotation risk"
-  },
-  {
-   "id": 673,
-   "name": "Browne",
-   "team": "SUN",
-   "position": "MID",
-   "price": 4.5,
-   "owned": 0.0,
-   "xp": [
-    0.17,
-    0.16,
-    0.16,
-    0.17,
-    0.16,
-    0.15
-   ],
-   "var": [
-    0.31,
-    0.307,
-    0.303,
-    0.311,
-    0.306,
-    0.296
-   ],
-   "projected": 0.97,
-   "per_million": 0.216,
-   "minutes": 6.43,
-   "fixture_score": 3.32,
-   "availability": 1.0,
-   "confidence": "low",
-   "moved_club": false,
-   "note": "rotation risk"
-  },
-  {
-   "id": 675,
-   "name": "Proctor",
-   "team": "SUN",
-   "position": "MID",
-   "price": 4.5,
-   "owned": 0.0,
-   "xp": [
-    0.17,
-    0.16,
-    0.16,
-    0.17,
-    0.16,
-    0.15
-   ],
-   "var": [
-    0.31,
-    0.307,
-    0.303,
-    0.311,
-    0.306,
-    0.296
-   ],
-   "projected": 0.97,
-   "per_million": 0.216,
-   "minutes": 6.43,
-   "fixture_score": 3.32,
    "availability": 1.0,
    "confidence": "low",
    "moved_club": true,
@@ -15938,16 +15874,16 @@
     0.12
    ],
    "var": [
-    0.25,
-    0.25,
-    0.25,
-    0.25,
-    0.25,
-    0.25
+    0.251,
+    0.251,
+    0.251,
+    0.251,
+    0.251,
+    0.251
    ],
    "projected": 0.72,
    "per_million": 0.16,
-   "minutes": 5.48,
+   "minutes": 5.52,
    "fixture_score": 2.13,
    "availability": 1.0,
    "confidence": "low",
@@ -17528,7 +17464,7 @@
    "team": "CHE",
    "position": "FWD",
    "price": 7.5,
-   "owned": 22.6,
+   "owned": 22.5,
    "xp": [
     0.0,
     0.0,
@@ -19120,7 +19056,7 @@
    "availability": 0.0,
    "confidence": "low",
    "moved_club": false,
-   "note": "Knee injury - Unknown return date"
+   "note": "Knee injury - Expected back 30 Dec"
   },
   {
    "id": 371,
@@ -19185,6 +19121,38 @@
    "confidence": "low",
    "moved_club": false,
    "note": "Has joined Internazionale permanently"
+  },
+  {
+   "id": 374,
+   "name": "Endo",
+   "team": "LIV",
+   "position": "MID",
+   "price": 4.8,
+   "owned": 0.1,
+   "xp": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "var": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "projected": 0.0,
+   "per_million": 0.0,
+   "minutes": 0.0,
+   "fixture_score": 2.13,
+   "availability": 0.0,
+   "confidence": "low",
+   "moved_club": false,
+   "note": "Muscular injury - Expected back 30 Jan"
   },
   {
    "id": 380,
@@ -20432,7 +20400,7 @@
    "availability": 0.0,
    "confidence": "medium",
    "moved_club": false,
-   "note": "Hamstring injury - Unknown return date"
+   "note": "Hamstring injury - Expected back 2 Jan"
   },
   {
    "id": 537,
@@ -20624,7 +20592,39 @@
    "availability": 0.0,
    "confidence": "low",
    "moved_club": false,
-   "note": "Knee injury - Unknown return date"
+   "note": "Knee injury - Expected back 2 Jan"
+  },
+  {
+   "id": 673,
+   "name": "Browne",
+   "team": "SUN",
+   "position": "MID",
+   "price": 4.5,
+   "owned": 0.0,
+   "xp": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "var": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "projected": 0.0,
+   "per_million": 0.0,
+   "minutes": 0.0,
+   "fixture_score": 3.32,
+   "availability": 0.0,
+   "confidence": "low",
+   "moved_club": false,
+   "note": "Ankle injury - Unknown return date"
   },
   {
    "id": 303,
@@ -21552,8 +21552,8 @@
     15,
     68,
     124,
+    86,
     411,
-    106,
     79
    ]
   },
@@ -21566,7 +21566,7 @@
    "5": 411
   },
   "cost": 99.8,
-  "expected_points": 260.15,
+  "expected_points": 260.27,
   "status": "optimal"
  },
  "lineup": {
@@ -21601,9 +21601,9 @@
     112
    ],
    "hit": 0,
-   "gross_gain": 6.22,
-   "net_gain": 6.22,
-   "uncertainty": 5.96,
+   "gross_gain": 6.36,
+   "net_gain": 6.36,
+   "uncertainty": 5.97,
    "note": "uses a free transfer",
    "in": [
     533
@@ -21616,9 +21616,9 @@
     102
    ],
    "hit": 4,
-   "gross_gain": 13.46,
-   "net_gain": 9.46,
-   "uncertainty": 8.47,
+   "gross_gain": 13.61,
+   "net_gain": 9.61,
+   "uncertainty": 8.48,
    "note": "costs a hit",
    "in": [
     533,
@@ -21642,8 +21642,8 @@
    "action": "hold",
    "best_gameweek": 19,
    "best_value": 7.43,
-   "value_now": 6.230000000000004,
-   "reason": "GW19 is the best of 6 weeks in view at 7.4; 18 weeks still unseen"
+   "value_now": 6.269999999999996,
+   "reason": "GW19 is the best of 6 weeks in view at 7.4; 17 weeks still unseen"
   },
   {
    "chip": "triple captain",
@@ -21651,23 +21651,23 @@
    "best_gameweek": 16,
    "best_value": 6.49,
    "value_now": 6.49,
-   "reason": "GW16 is the best of 6 weeks in view at 6.5; 18 weeks still unseen"
+   "reason": "GW16 is the best of 6 weeks in view at 6.5; 17 weeks still unseen"
   },
   {
    "chip": "bench boost",
    "action": "hold",
    "best_gameweek": 16,
-   "best_value": 7.08,
-   "value_now": 7.08,
-   "reason": "GW16 is the best of 6 weeks in view at 7.1; 18 weeks still unseen"
+   "best_value": 7.07,
+   "value_now": 7.07,
+   "reason": "GW16 is the best of 6 weeks in view at 7.1; 17 weeks still unseen"
   },
   {
    "chip": "free hit",
    "action": "hold",
    "best_gameweek": 19,
-   "best_value": 9.389999999999993,
-   "value_now": 6.819999999999993,
-   "reason": "GW19 is the best of 6 weeks in view at 9.4; 18 weeks still unseen"
+   "best_value": 9.419999999999995,
+   "value_now": 6.859999999999999,
+   "reason": "GW19 is the best of 6 weeks in view at 9.4; 17 weeks still unseen"
   }
  ],
  "league": null,
@@ -21967,8 +21967,8 @@
  },
  "schedule": {
   "phase": "idle",
-  "reason": "95h to the GW16 deadline \u2014 refresh prices and injuries only",
-  "hours_remaining": 95.0
+  "reason": "84h to the GW16 deadline \u2014 refresh prices and injuries only",
+  "hours_remaining": 84.1
  },
  "manager": {
   "entry_id": 6674798,
@@ -22002,7 +22002,7 @@
  },
  "review": {
   "gameweek": 15,
-  "provisional": true,
+  "provisional": false,
   "points": 56,
   "verdict": "56 points, 6 of 15, +0.9 against a league average of 55.1. The league's scores ran from 24 to 82 this week, so a gap this size is an ordinary week \u2014 not a verdict on the picks.",
   "league_position": 6,
@@ -22029,7 +22029,7 @@
    },
    {
     "name": "Neto",
-    "ownership": 4.4,
+    "ownership": 4.5,
     "points": 9
    }
   ],
@@ -22049,7 +22049,7 @@
     "points": 4,
     "multiplier": 1,
     "minutes": 90,
-    "ownership": 13.6,
+    "ownership": 13.7,
     "projected": 4.85
    },
    {
@@ -22094,7 +22094,7 @@
     "points": 9,
     "multiplier": 1,
     "minutes": 90,
-    "ownership": 4.4,
+    "ownership": 4.5,
     "projected": 3.04
    },
    {
@@ -22103,7 +22103,7 @@
     "points": 6,
     "multiplier": 1,
     "minutes": 90,
-    "ownership": 12.4,
+    "ownership": 12.3,
     "projected": 5.1
    },
    {
@@ -22112,7 +22112,7 @@
     "points": 2,
     "multiplier": 1,
     "minutes": 71,
-    "ownership": 36.8,
+    "ownership": 36.9,
     "projected": 3.37
    },
    {
@@ -22130,7 +22130,7 @@
     "points": 2,
     "multiplier": 1,
     "minutes": 71,
-    "ownership": 31.1,
+    "ownership": 31.2,
     "projected": 3.12
    },
    {
@@ -22148,7 +22148,7 @@
     "points": 0,
     "multiplier": 0,
     "minutes": 0,
-    "ownership": 23.7,
+    "ownership": 23.3,
     "projected": 3.55
    },
    {
@@ -22157,7 +22157,7 @@
     "points": 2,
     "multiplier": 0,
     "minutes": 90,
-    "ownership": 7.3,
+    "ownership": 7.4,
     "projected": 3.7
    },
    {
