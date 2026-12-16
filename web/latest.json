@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated": "2026-12-15T22:55:49+00:00",
+  "generated": "2026-12-16T07:21:45+00:00",
   "gameweek": 16,
   "deadline": "2026-12-19T11:00:00Z",
   "horizon": 6,
@@ -120,7 +120,7 @@
    "team": "ARS",
    "position": "MID",
    "price": 6.6,
-   "owned": 16.1,
+   "owned": 16.2,
    "xp": [
     5.61,
     5.31,
@@ -408,7 +408,7 @@
    "team": "BOU",
    "position": "FWD",
    "price": 6.7,
-   "owned": 31.2,
+   "owned": 31.3,
    "xp": [
     5.2,
     3.36,
@@ -504,7 +504,7 @@
    "team": "HUL",
    "position": "GKP",
    "price": 4.7,
-   "owned": 14.3,
+   "owned": 14.4,
    "xp": [
     3.7,
     4.2,
@@ -536,7 +536,7 @@
    "team": "LEE",
    "position": "DEF",
    "price": 5.4,
-   "owned": 13.1,
+   "owned": 13.2,
    "xp": [
     4.79,
     3.65,
@@ -728,7 +728,7 @@
    "team": "BOU",
    "position": "DEF",
    "price": 5.9,
-   "owned": 11.0,
+   "owned": 11.1,
    "xp": [
     4.86,
     3.95,
@@ -824,7 +824,7 @@
    "team": "BHA",
    "position": "GKP",
    "price": 4.9,
-   "owned": 27.6,
+   "owned": 27.7,
    "xp": [
     4.25,
     4.03,
@@ -856,7 +856,7 @@
    "team": "LIV",
    "position": "FWD",
    "price": 9.3,
-   "owned": 26.7,
+   "owned": 26.6,
    "xp": [
     3.36,
     3.12,
@@ -888,7 +888,7 @@
    "team": "BRE",
    "position": "GKP",
    "price": 5.0,
-   "owned": 6.3,
+   "owned": 6.4,
    "xp": [
     4.02,
     3.94,
@@ -920,7 +920,7 @@
    "team": "BRE",
    "position": "MID",
    "price": 5.8,
-   "owned": 7.4,
+   "owned": 7.3,
    "xp": [
     3.95,
     4.21,
@@ -1976,7 +1976,7 @@
    "team": "LEE",
    "position": "DEF",
    "price": 4.5,
-   "owned": 0.4,
+   "owned": 0.5,
    "xp": [
     3.69,
     2.78,
@@ -4408,7 +4408,7 @@
    "team": "MUN",
    "position": "MID",
    "price": 7.8,
-   "owned": 6.3,
+   "owned": 6.2,
    "xp": [
     2.05,
     2.67,
@@ -4920,7 +4920,7 @@
    "team": "TOT",
    "position": "DEF",
    "price": 5.3,
-   "owned": 23.3,
+   "owned": 23.2,
    "xp": [
     2.13,
     2.53,
@@ -13591,7 +13591,7 @@
    "name": "Cairns",
    "team": "LEE",
    "position": "GKP",
-   "price": 4.0,
+   "price": 3.9,
    "owned": 0.2,
    "xp": [
     0.24,
@@ -13610,7 +13610,7 @@
     0.661
    ],
    "projected": 1.26,
-   "per_million": 0.315,
+   "per_million": 0.323,
    "minutes": 5.62,
    "fixture_score": 2.7,
    "availability": 1.0,
@@ -13879,7 +13879,7 @@
    "name": "Davies",
    "team": "LIV",
    "position": "GKP",
-   "price": 4.0,
+   "price": 3.9,
    "owned": 0.1,
    "xp": [
     0.22,
@@ -13898,7 +13898,7 @@
     0.633
    ],
    "projected": 1.19,
-   "per_million": 0.297,
+   "per_million": 0.305,
    "minutes": 5.52,
    "fixture_score": 2.13,
    "availability": 1.0,
@@ -21967,8 +21967,8 @@
  },
  "schedule": {
   "phase": "idle",
-  "reason": "84h to the GW16 deadline \u2014 refresh prices and injuries only",
-  "hours_remaining": 84.1
+  "reason": "76h to the GW16 deadline \u2014 refresh prices and injuries only",
+  "hours_remaining": 75.6
  },
  "manager": {
   "entry_id": 6674798,
@@ -22040,7 +22040,7 @@
     "points": 2,
     "multiplier": 1,
     "minutes": 90,
-    "ownership": 27.6,
+    "ownership": 27.7,
     "projected": 4.46
    },
    {
@@ -22130,7 +22130,7 @@
     "points": 2,
     "multiplier": 1,
     "minutes": 71,
-    "ownership": 31.2,
+    "ownership": 31.3,
     "projected": 3.12
    },
    {
@@ -22148,7 +22148,7 @@
     "points": 0,
     "multiplier": 0,
     "minutes": 0,
-    "ownership": 23.3,
+    "ownership": 23.2,
     "projected": 3.55
    },
    {
